@@ -6,6 +6,19 @@ joint date-based block bootstrap, non-overlapping samples, hypothetical put payo
 analysis, and the professor's Hoeffding framework and monitoring examples.
 No investment strategy, order, account or Sanji behavior is changed by this release.
 
+## Final editorial review — December 4, 2026
+
+The Option 1 revision reports the completed, inconclusive test without searching
+for more profitable parameters. It adds the actual nightly `evaluate()` decision
+path, a brief offline HV20 audit and four primary-source literature discussions.
+HV20 retains both its 45% put-entry ceiling and its capital-priority role; neither
+is represented as validated by the audit. No statistical output or production
+file is changed. See [the submission review](FINAL_SUBMISSION_REVIEW.md) for the
+six assignment requirements, source checks and verification commands, and the
+[portable audit notes](audits/hv20_2026_12_04/README.md) for reproduction. The full
+audit report and private inputs remain in the original local research workspace,
+not a new public download.
+
 ## Findings and scope
 
 The evidence does not consistently support lower downside risk across BAC, KO,
