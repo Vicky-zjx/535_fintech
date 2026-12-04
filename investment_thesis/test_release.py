@@ -11,10 +11,80 @@ import unittest
 from unittest.mock import patch
 
 from final_project.data_provider import digest
+from final_project.strategy_config import STRATEGY_REVISION
 from . import architecture, fixed_store, forward_store, publication, research
 from .refresh import refresh
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+class CalendarReleaseTests(unittest.TestCase):
+    # Explicit exchange dates, not dates inferred from the function under test.
+    # These artificial prices are arithmetic fixtures only. They are never
+    # written to production history, used by refresh(), or published as evidence.
+    SESSIONS = ('2023-11-24', '2023-11-27', '2023-11-28', '2023-11-29',
+                '2023-11-30', '2023-12-01', '2023-12-04', '2023-12-05',
+                '2023-12-06', '2023-12-07', '2023-12-08')
+
+    def history(self, start='2023-11-23', end='2023-12-08'):
+        dates = [d for d in self.SESSIONS if start <= d <= end]
+        return dict(kind='historical_technical_signal_analysis',
+                    source='LSEG Data Platform',  # Required schema, NOT actual LSEG evidence.
+                    strategy_revision=STRATEGY_REVISION,
+                    market_snapshot_sha256='unit-test-only-never-publish',
+                    window=dict(analysis_start=start, analysis_end=end),
+                    tickers={t: {'daily_rows': [dict(signal_date=d, close=100.+i/10,
+                                                   valid=True, eligible=i % 2 == 0,
+                                                   exclusion=None)
+                                              for i, d in enumerate(dates)]}
+                             for t in ('BAC', 'KO', 'PFE', 'F')})
+
+    def test_original_failure_date_and_weekend_boundaries_are_supported(self):
+        for start, first in [('2023-11-23', '2023-11-24'),
+                             ('2023-11-25', '2023-11-27')]:
+            for end in ('2023-12-08', '2023-12-10'):
+                with self.subTest(start=start, end=end):
+                    h = self.history(start, end); before = deepcopy(h)
+                    dates, rows = research.outcomes(h)
+                    expected = [d for d in self.SESSIONS if start <= d <= end]
+                    self.assertEqual(dates, expected)
+                    self.assertEqual(dates[0], first); self.assertNotIn(start, dates)
+                    for ticker in h['tickers']:
+                        self.assertEqual([r['signal_date'] for r in rows[ticker]], expected)
+                        self.assertEqual(rows[ticker][0]['reference_date'], expected[1])
+                        self.assertEqual(rows[ticker][0]['outcome_date'], expected[6])
+                        self.assertEqual(rows[ticker][0]['status'], 'observed')
+                        self.assertEqual([r['status'] for r in rows[ticker][-6:]],
+                                         ['unmatured'] * 6)
+                    self.assertEqual(h, before)
+
+    def test_calendar_fixture_does_not_relax_complete_session_validation(self):
+        for ticker in ('BAC', 'KO', 'PFE', 'F'):
+            for corruption in ('missing_session', 'duplicate_session', 'holiday_row'):
+                with self.subTest(ticker=ticker, corruption=corruption):
+                    h = self.history(); source = h['tickers'][ticker]['daily_rows']
+                    if corruption == 'missing_session':
+                        source.pop(2)
+                    elif corruption == 'duplicate_session':
+                        source.insert(2, deepcopy(source[2]))
+                    else:
+                        source.insert(0, dict(source[0], signal_date='2023-11-23'))
+                    with self.assertRaisesRegex(ValueError, 'every exchange-session row'):
+                        research.outcomes(h)
+
+    def test_complete_calendar_retains_null_price_as_a_missing_path(self):
+        for index in (1, 3, 6):
+            with self.subTest(missing_index=index):
+                h = self.history()
+                h['tickers']['BAC']['daily_rows'][index]['close'] = None
+                before = deepcopy(h); dates, rows = research.outcomes(h)
+                r = rows['BAC'][0]
+                self.assertEqual(dates, list(self.SESSIONS))
+                self.assertEqual(r['status'], 'missing_path')
+                self.assertEqual(r['missing_dates'], [self.SESSIONS[index]])
+                for field in ('stock_return', 'adverse_move', 'tail_event'):
+                    self.assertIsNone(r[field])
+                self.assertEqual(h, before)
 
 
 class ReleaseTests(unittest.TestCase):
@@ -55,19 +125,15 @@ class ReleaseTests(unittest.TestCase):
                 d=json.loads(p.read_text()); change(d); p.write_text(json.dumps(d))
                 with self.assertRaises(ValueError):fixed_store.load(root)
 
-    def test_original_failure_date_and_weekend_boundaries_are_supported(self):
-        for start,first in [('2023-11-23','2023-11-24'),('2023-11-25','2023-11-27')]:
-            h=deepcopy(self.h); h['window']['analysis_start']=start
-            for item in h['tickers'].values():
-                item['daily_rows']=[r for r in item['daily_rows'] if r['signal_date']>=start]
-            dates,rows=research.outcomes(h)
-            self.assertEqual(dates[0],first); self.assertNotIn(start,dates)
-            self.assertEqual(rows['BAC'][0]['signal_date'],first)
-
     def test_later_real_session_changes_daily_tracker_not_fixed_research(self):
-        earlier=deepcopy(self.h); earlier['window']['analysis_end']='2026-11-20'
+        # Compare two complete windows already covered by the rolling input;
+        # a hard-coded historical date eventually falls outside that input.
+        source_dates=[r['signal_date'] for r in self.h['tickers']['BAC']['daily_rows']]
+        self.assertGreater(len(source_dates), 7)
+        prior_session=source_dates[-2]
+        earlier=deepcopy(self.h); earlier['window']['analysis_end']=prior_session
         for item in earlier['tickers'].values():
-            item['daily_rows']=[r for r in item['daily_rows'] if r['signal_date']<='2026-11-20']
+            item['daily_rows']=[r for r in item['daily_rows'] if r['signal_date']<=prior_session]
         before=digest(self.fixed)
         a=research.analyze(earlier); b=research.analyze(self.h)
         self.assertLess(a['window']['analysis_end'],b['window']['analysis_end'])

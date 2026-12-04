@@ -141,7 +141,8 @@ start to November 2023 although the rolling source no longer includes those
 sessions. This failure predates this editorial revision. It prevents that run's
 new tracker payload from being published; the page retains its prior timestamp.
 This release does not alter the production job or silently label retained data
-as current. The existing Thesis test defect needs a separately scoped correction.
+as current. This was the pre-maintenance state; the subsequently authorized
+test correction is recorded below.
 
 Verification for this editorial release: the original private-data workspace
 passed 102 Python research tests and 45 JavaScript tests. The clean release
@@ -158,3 +159,49 @@ controls. Mobile viewport emulation did not take effect in the available browser
 tool, so a real narrow-viewport visual check is not claimed. Existing responsive
 CSS and chart code are unchanged. All data, workflow and production files are
 byte-identical to the main-branch deployment baseline.
+
+## Independent refresh maintenance — December 4, 2026
+
+The release failure was reproduced against the validated production snapshot
+with market date December 3 and rolling start December 3, 2023 (first session
+December 4, 2023). The old holiday test incorrectly moved that start back to
+November 23 without supplying the absent sessions. The production completeness
+check correctly rejected it; that check has not been relaxed or modified.
+
+`test_release.CalendarReleaseTests` now uses explicit, complete 2023 exchange
+dates and deterministic artificial prices confined to in-memory unit-test
+fixtures. It checks Thanksgiving, a weekend start/end, exact reference/outcome
+dates and maturity. Separate negative cases verify that missing/duplicate
+sessions and a holiday row are rejected, and null prices remain missing paths
+rather than filled values. These fixtures never enter the research refresh or
+public market data. The real-data advancement test compares the latest two
+available sessions instead of an eventually out-of-range hard-coded endpoint.
+
+The targeted local run passed 64 Python checks and 45 JavaScript checks, without
+skipping the repaired test. The unchanged refresh/validation code advanced the
+tracker from November 24 to December 3 using the existing validated production
+snapshot. Its fixed three-/five-year study, put payoff, option illustrations,
+risk candidates and monitoring descriptions were compared exactly with the
+prior public package and were unchanged. Runtime/private outputs remain ignored;
+only the existing workflow publishes the two permitted aggregate status/tracker
+files. No production workflow, price, order, Sanji or strategy file was changed.
+
+A subsequent browser check successfully used an actual 390 × 844 CSS-pixel
+viewport (not desktop zoom). The document width remained 390 pixels after plots
+resized; navigation and scenario controls worked, and wide tables retained
+their own horizontal scroll containers. This is responsive-browser testing,
+not a claim of testing on physical phone hardware.
+
+Reproduction in a clean checkout, using the existing Python dependencies and
+Node, without credentials or fresh market queries:
+
+```sh
+python -m investment_thesis.refresh --upstream manual --verify-page
+python -m unittest investment_thesis.test_release -v
+python -m unittest investment_thesis.test_research investment_thesis.test_reliability investment_thesis.test_workflow_isolation investment_thesis.test_architecture -q
+node --test investment_thesis/test_page.cjs investment_thesis/test_reliability.cjs investment_thesis/test_lecture.cjs investment_thesis/test_payoff.cjs investment_thesis/test_rough_alpha.cjs
+```
+
+Hosted publication uses only the existing independent `investment-thesis.yaml`
+manual dispatch. It consumes the validated production outputs; it does not
+dispatch the nightly trading job or open an LSEG session.
