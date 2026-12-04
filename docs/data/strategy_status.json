@@ -2,9 +2,9 @@
   "schema_version": 1,
   "mode": "live",
   "status": "success",
-  "attempted_at": "2026-12-03T01:27:13.048548+00:00",
-  "successful_at": "2026-12-03T01:27:13.048548+00:00",
-  "market_data_retrieved_at": "2026-12-03T01:27:13.048548+00:00",
+  "attempted_at": "2026-12-04T03:49:02.956742+00:00",
+  "successful_at": "2026-12-04T03:49:02.956742+00:00",
+  "market_data_retrieved_at": "2026-12-04T03:49:02.956742+00:00",
   "source": "LSEG Data Platform",
   "orders_updated": true,
   "errors": [],
@@ -18,16 +18,15 @@
       ],
       "category": "Technical filter failed",
       "technical_status": "Technical filter failed",
-      "close": 48.5,
-      "price_date": "2026-12-02",
+      "close": 47.49,
+      "price_date": "2026-12-03",
       "observation_window": {
-        "window_start": "2026-09-16",
-        "window_end": "2026-12-02",
+        "window_start": "2026-09-17",
+        "window_end": "2026-12-03",
         "expected_sessions": 55,
         "valid_closes": 55,
         "missing_dates": [],
         "sma20_dates": [
-          "2026-11-04",
           "2026-11-05",
           "2026-11-06",
           "2026-11-09",
@@ -46,10 +45,10 @@
           "2026-11-27",
           "2026-11-30",
           "2026-12-01",
-          "2026-12-02"
+          "2026-12-02",
+          "2026-12-03"
         ],
         "sma50_dates": [
-          "2026-09-23",
           "2026-09-24",
           "2026-09-25",
           "2026-09-28",
@@ -98,13 +97,10 @@
           "2026-11-27",
           "2026-11-30",
           "2026-12-01",
-          "2026-12-02"
+          "2026-12-02",
+          "2026-12-03"
         ],
         "hv20_return_pairs": [
-          [
-            "2026-11-03",
-            "2026-11-04"
-          ],
           [
             "2026-11-04",
             "2026-11-05"
@@ -180,14 +176,18 @@
           [
             "2026-12-01",
             "2026-12-02"
+          ],
+          [
+            "2026-12-02",
+            "2026-12-03"
           ]
         ],
-        "r5_anchor_date": "2026-11-24"
+        "r5_anchor_date": "2026-11-25"
       },
-      "sma20": 49.4215,
-      "sma50": 51.3556,
-      "hv20": 0.28318935935273715,
-      "r5": -0.0012355848434926209,
+      "sma20": 49.2145,
+      "sma50": 51.1854,
+      "hv20": 0.24846427058241552,
+      "r5": -0.021631644004944328,
       "filters": {
         "trend": false,
         "volatility": true,
@@ -209,16 +209,15 @@
       ],
       "category": "Already proposed",
       "technical_status": "Technical filter passed",
-      "close": 94.58,
-      "price_date": "2026-12-02",
+      "close": 94.85,
+      "price_date": "2026-12-03",
       "observation_window": {
-        "window_start": "2026-09-16",
-        "window_end": "2026-12-02",
+        "window_start": "2026-09-17",
+        "window_end": "2026-12-03",
         "expected_sessions": 55,
         "valid_closes": 55,
         "missing_dates": [],
         "sma20_dates": [
-          "2026-11-04",
           "2026-11-05",
           "2026-11-06",
           "2026-11-09",
@@ -237,10 +236,10 @@
           "2026-11-27",
           "2026-11-30",
           "2026-12-01",
-          "2026-12-02"
+          "2026-12-02",
+          "2026-12-03"
         ],
         "sma50_dates": [
-          "2026-09-23",
           "2026-09-24",
           "2026-09-25",
           "2026-09-28",
@@ -289,13 +288,10 @@
           "2026-11-27",
           "2026-11-30",
           "2026-12-01",
-          "2026-12-02"
+          "2026-12-02",
+          "2026-12-03"
         ],
         "hv20_return_pairs": [
-          [
-            "2026-11-03",
-            "2026-11-04"
-          ],
           [
             "2026-11-04",
             "2026-11-05"
@@ -371,14 +367,18 @@
           [
             "2026-12-01",
             "2026-12-02"
+          ],
+          [
+            "2026-12-02",
+            "2026-12-03"
           ]
         ],
-        "r5_anchor_date": "2026-11-24"
+        "r5_anchor_date": "2026-11-25"
       },
-      "sma20": 96.8415,
-      "sma50": 92.9072,
-      "hv20": 0.17710191318689092,
-      "r5": -0.03114115959844299,
+      "sma20": 96.794,
+      "sma50": 93.0424,
+      "hv20": 0.17306123463152495,
+      "r5": -0.028076647197458837,
       "filters": {
         "trend": true,
         "volatility": true,
@@ -400,16 +400,15 @@
       ],
       "category": "Already proposed",
       "technical_status": "Technical filter failed",
-      "close": 28.61,
-      "price_date": "2026-12-02",
+      "close": 28.32,
+      "price_date": "2026-12-03",
       "observation_window": {
-        "window_start": "2026-09-16",
-        "window_end": "2026-12-02",
+        "window_start": "2026-09-17",
+        "window_end": "2026-12-03",
         "expected_sessions": 55,
         "valid_closes": 55,
         "missing_dates": [],
         "sma20_dates": [
-          "2026-11-04",
           "2026-11-05",
           "2026-11-06",
           "2026-11-09",
@@ -428,10 +427,10 @@
           "2026-11-27",
           "2026-11-30",
           "2026-12-01",
-          "2026-12-02"
+          "2026-12-02",
+          "2026-12-03"
         ],
         "sma50_dates": [
-          "2026-09-23",
           "2026-09-24",
           "2026-09-25",
           "2026-09-28",
@@ -480,13 +479,10 @@
           "2026-11-27",
           "2026-11-30",
           "2026-12-01",
-          "2026-12-02"
+          "2026-12-02",
+          "2026-12-03"
         ],
         "hv20_return_pairs": [
-          [
-            "2026-11-03",
-            "2026-11-04"
-          ],
           [
             "2026-11-04",
             "2026-11-05"
@@ -562,14 +558,18 @@
           [
             "2026-12-01",
             "2026-12-02"
+          ],
+          [
+            "2026-12-02",
+            "2026-12-03"
           ]
         ],
-        "r5_anchor_date": "2026-11-24"
+        "r5_anchor_date": "2026-11-25"
       },
-      "sma20": 28.723,
-      "sma50": 28.9128,
-      "hv20": 0.2508838577770229,
-      "r5": 0.005270555165143964,
+      "sma20": 28.5995,
+      "sma50": 28.9156,
+      "hv20": 0.228503712489817,
+      "r5": -0.004919184820801115,
       "filters": {
         "trend": false,
         "volatility": true,
@@ -591,16 +591,15 @@
       ],
       "category": "Technical filter failed",
       "technical_status": "Technical filter failed",
-      "close": 11.47,
-      "price_date": "2026-12-02",
+      "close": 11.32,
+      "price_date": "2026-12-03",
       "observation_window": {
-        "window_start": "2026-09-16",
-        "window_end": "2026-12-02",
+        "window_start": "2026-09-17",
+        "window_end": "2026-12-03",
         "expected_sessions": 55,
         "valid_closes": 55,
         "missing_dates": [],
         "sma20_dates": [
-          "2026-11-04",
           "2026-11-05",
           "2026-11-06",
           "2026-11-09",
@@ -619,10 +618,10 @@
           "2026-11-27",
           "2026-11-30",
           "2026-12-01",
-          "2026-12-02"
+          "2026-12-02",
+          "2026-12-03"
         ],
         "sma50_dates": [
-          "2026-09-23",
           "2026-09-24",
           "2026-09-25",
           "2026-09-28",
@@ -671,13 +670,10 @@
           "2026-11-27",
           "2026-11-30",
           "2026-12-01",
-          "2026-12-02"
+          "2026-12-02",
+          "2026-12-03"
         ],
         "hv20_return_pairs": [
-          [
-            "2026-11-03",
-            "2026-11-04"
-          ],
           [
             "2026-11-04",
             "2026-11-05"
@@ -753,14 +749,18 @@
           [
             "2026-12-01",
             "2026-12-02"
+          ],
+          [
+            "2026-12-02",
+            "2026-12-03"
           ]
         ],
-        "r5_anchor_date": "2026-11-24"
+        "r5_anchor_date": "2026-11-25"
       },
-      "sma20": 11.965,
-      "sma50": 12.100999999999999,
-      "hv20": 0.38841996802936535,
-      "r5": -0.04016736401673626,
+      "sma20": 11.8975,
+      "sma50": 12.0686,
+      "hv20": 0.37019323235954826,
+      "r5": -0.06984387838948225,
       "filters": {
         "trend": false,
         "volatility": true,
@@ -790,11 +790,11 @@
     }
   },
   "calendar": {
-    "as_of": "2026-12-02",
-    "target_session": "2026-12-03",
+    "as_of": "2026-12-03",
+    "target_session": "2026-12-04",
     "first_session_of_week": false,
     "exchange": "XNYS",
-    "close_time": "2026-12-02T21:00:00+00:00"
+    "close_time": "2026-12-03T21:00:00+00:00"
   },
   "strategy_revision": "gap-aware-flexible-weekly-v2",
   "requested_mode": "course",
@@ -819,7 +819,7 @@
   "outcome": "awaiting_order_confirmation",
   "evaluated_orders": [],
   "evaluation_kind": "fresh_api",
-  "market_snapshot_sha256": "bdd3fc3251f529d32ef5d043ee8e94b4d982d37248fe0b55fcb715630d0e94cf",
+  "market_snapshot_sha256": "27adb2af5628a1910036e0bd2fbc383723f9830f70090a01ed61055b0f34bd50",
   "authoritative_account_available": false,
   "account_status": "Sanji book unavailable; professor-confirmed initial zero inventory and student-authorized $40,000 simulated cash used, not an official balance",
   "account_assumptions": {
@@ -945,8 +945,8 @@
       "ric": "BAC.N",
       "errors": [],
       "price_recovery": {
-        "window_start": "2026-09-16",
-        "window_end": "2026-12-02",
+        "window_start": "2026-09-17",
+        "window_end": "2026-12-03",
         "field": "TR.PriceClose",
         "currency": "USD",
         "recovered": [],
@@ -964,8 +964,8 @@
       "ric": "KO.N",
       "errors": [],
       "price_recovery": {
-        "window_start": "2026-09-16",
-        "window_end": "2026-12-02",
+        "window_start": "2026-09-17",
+        "window_end": "2026-12-03",
         "field": "TR.PriceClose",
         "currency": "USD",
         "recovered": [],
@@ -992,8 +992,8 @@
       "ric": "PFE.N",
       "errors": [],
       "price_recovery": {
-        "window_start": "2026-09-16",
-        "window_end": "2026-12-02",
+        "window_start": "2026-09-17",
+        "window_end": "2026-12-03",
         "field": "TR.PriceClose",
         "currency": "USD",
         "recovered": [],
@@ -1024,8 +1024,8 @@
       "ric": "F.N",
       "errors": [],
       "price_recovery": {
-        "window_start": "2026-09-16",
-        "window_end": "2026-12-02",
+        "window_start": "2026-09-17",
+        "window_end": "2026-12-03",
         "field": "TR.PriceClose",
         "currency": "USD",
         "recovered": [],

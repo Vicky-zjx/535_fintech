@@ -3,22 +3,22 @@
   "kind": "historical_technical_signal_analysis",
   "strategy_revision": "gap-aware-flexible-weekly-v2",
   "source": "LSEG Data Platform",
-  "market_retrieved_at": "2026-12-03T01:27:13.048548+00:00",
+  "market_retrieved_at": "2026-12-04T03:49:02.956742+00:00",
   "window": {
-    "analysis_start": "2023-12-02",
-    "analysis_end": "2026-12-02",
+    "analysis_start": "2023-12-03",
+    "analysis_end": "2026-12-03",
     "query_start": "2023-09-15",
     "warmup_sessions_requested": 55,
-    "expected_sample_sessions": 752
+    "expected_sample_sessions": 753
   },
   "status": "complete",
   "tickers": {
     "BAC": {
       "coverage": {
-        "expected_sessions": 752,
-        "observed_sessions": 752,
+        "expected_sessions": 753,
+        "observed_sessions": 753,
         "first_observed": "2023-12-04",
-        "last_observed": "2026-12-02",
+        "last_observed": "2026-12-03",
         "missing_dates": [],
         "observed_warmup_closes": 55,
         "requested_warmup_closes": 55,
@@ -26,20 +26,54 @@
         "complete": true
       },
       "daily": {
-        "candidate_dates": 752,
-        "evaluated_dates": 752,
+        "candidate_dates": 753,
+        "evaluated_dates": 753,
         "excluded_dates": 0,
         "pass_counts": {
           "trend": 473,
-          "volatility": 731,
-          "sudden_drop": 741,
+          "volatility": 732,
+          "sudden_drop": 742,
           "combined": 473
         },
         "pass_rates": {
-          "trend": 0.6289893617021277,
-          "volatility": 0.9720744680851063,
-          "sudden_drop": 0.9853723404255319,
-          "combined": 0.6289893617021277
+          "trend": 0.6281540504648074,
+          "volatility": 0.9721115537848606,
+          "sudden_drop": 0.9853917662682603,
+          "combined": 0.6281540504648074
+        },
+        "standalone_rejections": {
+          "trend": 280,
+          "volatility": 21,
+          "sudden_drop": 11
+        },
+        "exclusive_rejections": {
+          "trend": 253,
+          "volatility": 0,
+          "sudden_drop": 0
+        },
+        "rejection_patterns": {
+          "pass_all": 473,
+          "trend": 253,
+          "trend+sudden_drop": 6,
+          "trend+volatility+sudden_drop": 5,
+          "trend+volatility": 16
+        }
+      },
+      "weekly": {
+        "candidate_dates": 753,
+        "evaluated_dates": 753,
+        "excluded_dates": 0,
+        "pass_counts": {
+          "trend": 474,
+          "volatility": 732,
+          "sudden_drop": 742,
+          "combined": 474
+        },
+        "pass_rates": {
+          "trend": 0.6294820717131474,
+          "volatility": 0.9721115537848606,
+          "sudden_drop": 0.9853917662682603,
+          "combined": 0.6294820717131474
         },
         "standalone_rejections": {
           "trend": 279,
@@ -52,42 +86,8 @@
           "sudden_drop": 0
         },
         "rejection_patterns": {
-          "pass_all": 473,
-          "trend": 252,
-          "trend+sudden_drop": 6,
-          "trend+volatility+sudden_drop": 5,
-          "trend+volatility": 16
-        }
-      },
-      "weekly": {
-        "candidate_dates": 752,
-        "evaluated_dates": 752,
-        "excluded_dates": 0,
-        "pass_counts": {
-          "trend": 474,
-          "volatility": 731,
-          "sudden_drop": 741,
-          "combined": 474
-        },
-        "pass_rates": {
-          "trend": 0.6303191489361702,
-          "volatility": 0.9720744680851063,
-          "sudden_drop": 0.9853723404255319,
-          "combined": 0.6303191489361702
-        },
-        "standalone_rejections": {
-          "trend": 278,
-          "volatility": 21,
-          "sudden_drop": 11
-        },
-        "exclusive_rejections": {
-          "trend": 251,
-          "volatility": 0,
-          "sudden_drop": 0
-        },
-        "rejection_patterns": {
           "pass_all": 474,
-          "trend": 251,
+          "trend": 252,
           "trend+sudden_drop": 6,
           "trend+volatility+sudden_drop": 5,
           "trend+volatility": 16
@@ -191,34 +191,34 @@
           }
         },
         "2026": {
-          "candidate_dates": 231,
-          "evaluated_dates": 231,
+          "candidate_dates": 232,
+          "evaluated_dates": 232,
           "excluded_dates": 0,
           "pass_counts": {
             "trend": 98,
-            "volatility": 231,
-            "sudden_drop": 231,
+            "volatility": 232,
+            "sudden_drop": 232,
             "combined": 98
           },
           "pass_rates": {
-            "trend": 0.42424242424242425,
+            "trend": 0.4224137931034483,
             "volatility": 1.0,
             "sudden_drop": 1.0,
-            "combined": 0.42424242424242425
+            "combined": 0.4224137931034483
           },
           "standalone_rejections": {
-            "trend": 133,
+            "trend": 134,
             "volatility": 0,
             "sudden_drop": 0
           },
           "exclusive_rejections": {
-            "trend": 133,
+            "trend": 134,
             "volatility": 0,
             "sudden_drop": 0
           },
           "rejection_patterns": {
             "pass_all": 98,
-            "trend": 133
+            "trend": 134
           }
         }
       },
@@ -16010,6 +16010,27 @@
           "missing_dates_in_window": "",
           "hv_return_start": "2026-11-03",
           "hv_return_end": "2026-12-02",
+          "trend": false,
+          "volatility": true,
+          "sudden_drop": true,
+          "eligible": false
+        },
+        {
+          "ticker": "BAC",
+          "signal_date": "2026-12-03",
+          "entry_session": "2026-12-04",
+          "first_weekly_session": false,
+          "valid": true,
+          "exclusion": null,
+          "close": 47.49,
+          "sma20": 49.2145,
+          "sma50": 51.1854,
+          "hv20": 0.24846427058241552,
+          "r5": -0.021631644004944328,
+          "valid_closes_in_window": 55,
+          "missing_dates_in_window": "",
+          "hv_return_start": "2026-11-04",
+          "hv_return_end": "2026-12-03",
           "trend": false,
           "volatility": true,
           "sudden_drop": true,
@@ -31808,15 +31829,36 @@
           "volatility": true,
           "sudden_drop": true,
           "eligible": false
+        },
+        {
+          "ticker": "BAC",
+          "signal_date": "2026-12-02",
+          "entry_session": "2026-12-03",
+          "first_weekly_session": false,
+          "valid": true,
+          "exclusion": null,
+          "close": 48.5,
+          "sma20": 49.4215,
+          "sma50": 51.3556,
+          "hv20": 0.28318935935273715,
+          "r5": -0.0012355848434926209,
+          "valid_closes_in_window": 55,
+          "missing_dates_in_window": "",
+          "hv_return_start": "2026-11-03",
+          "hv_return_end": "2026-12-02",
+          "trend": false,
+          "volatility": true,
+          "sudden_drop": true,
+          "eligible": false
         }
       ]
     },
     "KO": {
       "coverage": {
-        "expected_sessions": 752,
-        "observed_sessions": 752,
+        "expected_sessions": 753,
+        "observed_sessions": 753,
         "first_observed": "2023-12-04",
-        "last_observed": "2026-12-02",
+        "last_observed": "2026-12-03",
         "missing_dates": [],
         "observed_warmup_closes": 55,
         "requested_warmup_closes": 55,
@@ -31824,20 +31866,20 @@
         "complete": true
       },
       "daily": {
-        "candidate_dates": 752,
-        "evaluated_dates": 752,
+        "candidate_dates": 753,
+        "evaluated_dates": 753,
         "excluded_dates": 0,
         "pass_counts": {
-          "trend": 446,
-          "volatility": 752,
-          "sudden_drop": 752,
-          "combined": 446
+          "trend": 447,
+          "volatility": 753,
+          "sudden_drop": 753,
+          "combined": 447
         },
         "pass_rates": {
-          "trend": 0.5930851063829787,
+          "trend": 0.5936254980079682,
           "volatility": 1.0,
           "sudden_drop": 1.0,
-          "combined": 0.5930851063829787
+          "combined": 0.5936254980079682
         },
         "standalone_rejections": {
           "trend": 306,
@@ -31850,25 +31892,25 @@
           "sudden_drop": 0
         },
         "rejection_patterns": {
-          "pass_all": 446,
+          "pass_all": 447,
           "trend": 306
         }
       },
       "weekly": {
-        "candidate_dates": 752,
-        "evaluated_dates": 752,
+        "candidate_dates": 753,
+        "evaluated_dates": 753,
         "excluded_dates": 0,
         "pass_counts": {
-          "trend": 446,
-          "volatility": 752,
-          "sudden_drop": 752,
-          "combined": 446
+          "trend": 447,
+          "volatility": 753,
+          "sudden_drop": 753,
+          "combined": 447
         },
         "pass_rates": {
-          "trend": 0.5930851063829787,
+          "trend": 0.5936254980079682,
           "volatility": 1.0,
           "sudden_drop": 1.0,
-          "combined": 0.5930851063829787
+          "combined": 0.5936254980079682
         },
         "standalone_rejections": {
           "trend": 306,
@@ -31881,7 +31923,7 @@
           "sudden_drop": 0
         },
         "rejection_patterns": {
-          "pass_all": 446,
+          "pass_all": 447,
           "trend": 306
         }
       },
@@ -31979,20 +32021,20 @@
           }
         },
         "2026": {
-          "candidate_dates": 231,
-          "evaluated_dates": 231,
+          "candidate_dates": 232,
+          "evaluated_dates": 232,
           "excluded_dates": 0,
           "pass_counts": {
-            "trend": 157,
-            "volatility": 231,
-            "sudden_drop": 231,
-            "combined": 157
+            "trend": 158,
+            "volatility": 232,
+            "sudden_drop": 232,
+            "combined": 158
           },
           "pass_rates": {
-            "trend": 0.6796536796536796,
+            "trend": 0.6810344827586207,
             "volatility": 1.0,
             "sudden_drop": 1.0,
-            "combined": 0.6796536796536796
+            "combined": 0.6810344827586207
           },
           "standalone_rejections": {
             "trend": 74,
@@ -32006,7 +32048,7 @@
           },
           "rejection_patterns": {
             "trend": 74,
-            "pass_all": 157
+            "pass_all": 158
           }
         }
       },
@@ -47798,6 +47840,27 @@
           "missing_dates_in_window": "",
           "hv_return_start": "2026-11-03",
           "hv_return_end": "2026-12-02",
+          "trend": true,
+          "volatility": true,
+          "sudden_drop": true,
+          "eligible": true
+        },
+        {
+          "ticker": "KO",
+          "signal_date": "2026-12-03",
+          "entry_session": "2026-12-04",
+          "first_weekly_session": false,
+          "valid": true,
+          "exclusion": null,
+          "close": 94.85,
+          "sma20": 96.794,
+          "sma50": 93.0424,
+          "hv20": 0.17306123463152495,
+          "r5": -0.028076647197458837,
+          "valid_closes_in_window": 55,
+          "missing_dates_in_window": "",
+          "hv_return_start": "2026-11-04",
+          "hv_return_end": "2026-12-03",
           "trend": true,
           "volatility": true,
           "sudden_drop": true,
@@ -63596,15 +63659,36 @@
           "volatility": true,
           "sudden_drop": true,
           "eligible": true
+        },
+        {
+          "ticker": "KO",
+          "signal_date": "2026-12-02",
+          "entry_session": "2026-12-03",
+          "first_weekly_session": false,
+          "valid": true,
+          "exclusion": null,
+          "close": 94.58,
+          "sma20": 96.8415,
+          "sma50": 92.9072,
+          "hv20": 0.17710191318689092,
+          "r5": -0.03114115959844299,
+          "valid_closes_in_window": 55,
+          "missing_dates_in_window": "",
+          "hv_return_start": "2026-11-03",
+          "hv_return_end": "2026-12-02",
+          "trend": true,
+          "volatility": true,
+          "sudden_drop": true,
+          "eligible": true
         }
       ]
     },
     "PFE": {
       "coverage": {
-        "expected_sessions": 752,
-        "observed_sessions": 752,
+        "expected_sessions": 753,
+        "observed_sessions": 753,
         "first_observed": "2023-12-04",
-        "last_observed": "2026-12-02",
+        "last_observed": "2026-12-03",
         "missing_dates": [],
         "observed_warmup_closes": 55,
         "requested_warmup_closes": 55,
@@ -63612,65 +63696,65 @@
         "complete": true
       },
       "daily": {
-        "candidate_dates": 752,
-        "evaluated_dates": 752,
+        "candidate_dates": 753,
+        "evaluated_dates": 753,
         "excluded_dates": 0,
         "pass_counts": {
           "trend": 277,
-          "volatility": 752,
-          "sudden_drop": 743,
+          "volatility": 753,
+          "sudden_drop": 744,
           "combined": 277
         },
         "pass_rates": {
-          "trend": 0.3683510638297872,
+          "trend": 0.36786188579017265,
           "volatility": 1.0,
-          "sudden_drop": 0.988031914893617,
-          "combined": 0.3683510638297872
+          "sudden_drop": 0.9880478087649402,
+          "combined": 0.36786188579017265
         },
         "standalone_rejections": {
-          "trend": 475,
+          "trend": 476,
           "volatility": 0,
           "sudden_drop": 9
         },
         "exclusive_rejections": {
-          "trend": 466,
+          "trend": 467,
           "volatility": 0,
           "sudden_drop": 0
         },
         "rejection_patterns": {
-          "trend": 466,
+          "trend": 467,
           "trend+sudden_drop": 9,
           "pass_all": 277
         }
       },
       "weekly": {
-        "candidate_dates": 752,
-        "evaluated_dates": 752,
+        "candidate_dates": 753,
+        "evaluated_dates": 753,
         "excluded_dates": 0,
         "pass_counts": {
           "trend": 277,
-          "volatility": 752,
-          "sudden_drop": 743,
+          "volatility": 753,
+          "sudden_drop": 744,
           "combined": 277
         },
         "pass_rates": {
-          "trend": 0.3683510638297872,
+          "trend": 0.36786188579017265,
           "volatility": 1.0,
-          "sudden_drop": 0.988031914893617,
-          "combined": 0.3683510638297872
+          "sudden_drop": 0.9880478087649402,
+          "combined": 0.36786188579017265
         },
         "standalone_rejections": {
-          "trend": 475,
+          "trend": 476,
           "volatility": 0,
           "sudden_drop": 9
         },
         "exclusive_rejections": {
-          "trend": 466,
+          "trend": 467,
           "volatility": 0,
           "sudden_drop": 0
         },
         "rejection_patterns": {
-          "trend": 466,
+          "trend": 467,
           "trend+sudden_drop": 9,
           "pass_all": 277
         }
@@ -63771,33 +63855,33 @@
           }
         },
         "2026": {
-          "candidate_dates": 231,
-          "evaluated_dates": 231,
+          "candidate_dates": 232,
+          "evaluated_dates": 232,
           "excluded_dates": 0,
           "pass_counts": {
             "trend": 136,
-            "volatility": 231,
-            "sudden_drop": 230,
+            "volatility": 232,
+            "sudden_drop": 231,
             "combined": 136
           },
           "pass_rates": {
-            "trend": 0.5887445887445888,
+            "trend": 0.5862068965517241,
             "volatility": 1.0,
-            "sudden_drop": 0.9956709956709957,
-            "combined": 0.5887445887445888
+            "sudden_drop": 0.9956896551724138,
+            "combined": 0.5862068965517241
           },
           "standalone_rejections": {
-            "trend": 95,
+            "trend": 96,
             "volatility": 0,
             "sudden_drop": 1
           },
           "exclusive_rejections": {
-            "trend": 94,
+            "trend": 95,
             "volatility": 0,
             "sudden_drop": 0
           },
           "rejection_patterns": {
-            "trend": 94,
+            "trend": 95,
             "pass_all": 136,
             "trend+sudden_drop": 1
           }
@@ -79591,6 +79675,27 @@
           "missing_dates_in_window": "",
           "hv_return_start": "2026-11-03",
           "hv_return_end": "2026-12-02",
+          "trend": false,
+          "volatility": true,
+          "sudden_drop": true,
+          "eligible": false
+        },
+        {
+          "ticker": "PFE",
+          "signal_date": "2026-12-03",
+          "entry_session": "2026-12-04",
+          "first_weekly_session": false,
+          "valid": true,
+          "exclusion": null,
+          "close": 28.32,
+          "sma20": 28.5995,
+          "sma50": 28.9156,
+          "hv20": 0.228503712489817,
+          "r5": -0.004919184820801115,
+          "valid_closes_in_window": 55,
+          "missing_dates_in_window": "",
+          "hv_return_start": "2026-11-04",
+          "hv_return_end": "2026-12-03",
           "trend": false,
           "volatility": true,
           "sudden_drop": true,
@@ -95389,15 +95494,36 @@
           "volatility": true,
           "sudden_drop": true,
           "eligible": false
+        },
+        {
+          "ticker": "PFE",
+          "signal_date": "2026-12-02",
+          "entry_session": "2026-12-03",
+          "first_weekly_session": false,
+          "valid": true,
+          "exclusion": null,
+          "close": 28.61,
+          "sma20": 28.723,
+          "sma50": 28.9128,
+          "hv20": 0.2508838577770229,
+          "r5": 0.005270555165143964,
+          "valid_closes_in_window": 55,
+          "missing_dates_in_window": "",
+          "hv_return_start": "2026-11-03",
+          "hv_return_end": "2026-12-02",
+          "trend": false,
+          "volatility": true,
+          "sudden_drop": true,
+          "eligible": false
         }
       ]
     },
     "F": {
       "coverage": {
-        "expected_sessions": 752,
-        "observed_sessions": 752,
+        "expected_sessions": 753,
+        "observed_sessions": 753,
         "first_observed": "2023-12-04",
-        "last_observed": "2026-12-02",
+        "last_observed": "2026-12-03",
         "missing_dates": [],
         "observed_warmup_closes": 55,
         "requested_warmup_closes": 55,
@@ -95405,33 +95531,33 @@
         "complete": true
       },
       "daily": {
-        "candidate_dates": 752,
-        "evaluated_dates": 752,
+        "candidate_dates": 753,
+        "evaluated_dates": 753,
         "excluded_dates": 0,
         "pass_counts": {
           "trend": 359,
-          "volatility": 661,
-          "sudden_drop": 725,
+          "volatility": 662,
+          "sudden_drop": 726,
           "combined": 305
         },
         "pass_rates": {
-          "trend": 0.4773936170212766,
-          "volatility": 0.8789893617021277,
-          "sudden_drop": 0.964095744680851,
-          "combined": 0.40558510638297873
+          "trend": 0.4767596281540505,
+          "volatility": 0.8791500664010624,
+          "sudden_drop": 0.9641434262948207,
+          "combined": 0.4050464807436919
         },
         "standalone_rejections": {
-          "trend": 393,
+          "trend": 394,
           "volatility": 91,
           "sudden_drop": 27
         },
         "exclusive_rejections": {
-          "trend": 341,
+          "trend": 342,
           "volatility": 51,
           "sudden_drop": 0
         },
         "rejection_patterns": {
-          "trend": 341,
+          "trend": 342,
           "pass_all": 305,
           "trend+sudden_drop": 15,
           "trend+volatility+sudden_drop": 9,
@@ -95441,33 +95567,33 @@
         }
       },
       "weekly": {
-        "candidate_dates": 752,
-        "evaluated_dates": 752,
+        "candidate_dates": 753,
+        "evaluated_dates": 753,
         "excluded_dates": 0,
         "pass_counts": {
           "trend": 359,
-          "volatility": 661,
-          "sudden_drop": 725,
+          "volatility": 662,
+          "sudden_drop": 726,
           "combined": 305
         },
         "pass_rates": {
-          "trend": 0.4773936170212766,
-          "volatility": 0.8789893617021277,
-          "sudden_drop": 0.964095744680851,
-          "combined": 0.40558510638297873
+          "trend": 0.4767596281540505,
+          "volatility": 0.8791500664010624,
+          "sudden_drop": 0.9641434262948207,
+          "combined": 0.4050464807436919
         },
         "standalone_rejections": {
-          "trend": 393,
+          "trend": 394,
           "volatility": 91,
           "sudden_drop": 27
         },
         "exclusive_rejections": {
-          "trend": 341,
+          "trend": 342,
           "volatility": 51,
           "sudden_drop": 0
         },
         "rejection_patterns": {
-          "trend": 341,
+          "trend": 342,
           "pass_all": 305,
           "trend+sudden_drop": 15,
           "trend+volatility+sudden_drop": 9,
@@ -95578,33 +95704,33 @@
           }
         },
         "2026": {
-          "candidate_dates": 231,
-          "evaluated_dates": 231,
+          "candidate_dates": 232,
+          "evaluated_dates": 232,
           "excluded_dates": 0,
           "pass_counts": {
             "trend": 75,
-            "volatility": 203,
-            "sudden_drop": 223,
+            "volatility": 204,
+            "sudden_drop": 224,
             "combined": 47
           },
           "pass_rates": {
-            "trend": 0.3246753246753247,
-            "volatility": 0.8787878787878788,
-            "sudden_drop": 0.9653679653679653,
-            "combined": 0.20346320346320346
+            "trend": 0.3232758620689655,
+            "volatility": 0.8793103448275862,
+            "sudden_drop": 0.9655172413793104,
+            "combined": 0.2025862068965517
           },
           "standalone_rejections": {
-            "trend": 156,
+            "trend": 157,
             "volatility": 28,
             "sudden_drop": 8
           },
           "exclusive_rejections": {
-            "trend": 151,
+            "trend": 152,
             "volatility": 25,
             "sudden_drop": 0
           },
           "rejection_patterns": {
-            "trend": 151,
+            "trend": 152,
             "pass_all": 47,
             "trend+sudden_drop": 5,
             "volatility": 25,
@@ -111404,6 +111530,27 @@
           "volatility": true,
           "sudden_drop": true,
           "eligible": false
+        },
+        {
+          "ticker": "F",
+          "signal_date": "2026-12-03",
+          "entry_session": "2026-12-04",
+          "first_weekly_session": false,
+          "valid": true,
+          "exclusion": null,
+          "close": 11.32,
+          "sma20": 11.8975,
+          "sma50": 12.0686,
+          "hv20": 0.37019323235954826,
+          "r5": -0.06984387838948225,
+          "valid_closes_in_window": 55,
+          "missing_dates_in_window": "",
+          "hv_return_start": "2026-11-04",
+          "hv_return_end": "2026-12-03",
+          "trend": false,
+          "volatility": true,
+          "sudden_drop": true,
+          "eligible": false
         }
       ],
       "weekly_rows": [
@@ -127198,21 +127345,42 @@
           "volatility": true,
           "sudden_drop": true,
           "eligible": false
+        },
+        {
+          "ticker": "F",
+          "signal_date": "2026-12-02",
+          "entry_session": "2026-12-03",
+          "first_weekly_session": false,
+          "valid": true,
+          "exclusion": null,
+          "close": 11.47,
+          "sma20": 11.965,
+          "sma50": 12.100999999999999,
+          "hv20": 0.38841996802936535,
+          "r5": -0.04016736401673626,
+          "valid_closes_in_window": 55,
+          "missing_dates_in_window": "",
+          "hv_return_start": "2026-11-03",
+          "hv_return_end": "2026-12-02",
+          "trend": false,
+          "volatility": true,
+          "sudden_drop": true,
+          "eligible": false
         }
       ]
     }
   },
   "joint_weekly": {
-    "evaluated_dates": 752,
+    "evaluated_dates": 753,
     "multiple_eligible_dates": 509,
     "distribution": {
       "0": 27,
-      "1": 216,
+      "1": 217,
       "2": 268,
       "3": 214,
       "4": 27
     },
-    "candidate_dates": 752,
+    "candidate_dates": 753,
     "excluded_dates": 0,
     "rows": [
       {
@@ -133953,6 +134121,14 @@
           "KO"
         ],
         "eligible_count": 1
+      },
+      {
+        "entry_session": "2026-12-03",
+        "complete": true,
+        "eligible_tickers": [
+          "KO"
+        ],
+        "eligible_count": 1
       }
     ],
     "by_year": {
@@ -133990,11 +134166,11 @@
         }
       },
       "2026": {
-        "evaluated_dates": 231,
+        "evaluated_dates": 232,
         "multiple_eligible_dates": 150,
         "distribution": {
           "0": 4,
-          "1": 77,
+          "1": 78,
           "2": 92,
           "3": 55,
           "4": 3
@@ -134004,7 +134180,7 @@
   },
   "entry_sampling": "Every eligible next XNYS session; legacy weekly keys now contain daily entry opportunities, not orders or independent weekly trades. The live planner applies the durable once-per-ticker/week cap.",
   "scope": "Technical eligibility only; no historical option selection, cash allocation, fills, NAV or returns. Current fixed universe; closes as retrieved, not vintage unrevised data. SMA uses latest valid observations within 55 sessions; HV uses only adjacent-session returns.",
-  "generated_at": "2026-12-03T01:27:30.836566+00:00",
-  "market_snapshot_sha256": "bdd3fc3251f529d32ef5d043ee8e94b4d982d37248fe0b55fcb715630d0e94cf",
+  "generated_at": "2026-12-04T03:49:21.053864+00:00",
+  "market_snapshot_sha256": "27adb2af5628a1910036e0bd2fbc383723f9830f70090a01ed61055b0f34bd50",
   "matches_latest_market_attempt": true
 }
