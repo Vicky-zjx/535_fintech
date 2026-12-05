@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
   "mode": "demonstration",
-  "generated_at": "2026-12-04T03:49:20.016563+00:00",
+  "generated_at": "2026-12-05T11:26:07.580536+00:00",
   "strategy_revision": "gap-aware-flexible-weekly-v2",
   "label": "DEMONSTRATION ONLY \u2014 hypothetical accounts, not actual Sanji account orders",
   "market_source": "Retained real LSEG API response replay; not a new query or backtest",
-  "market_retrieved_at": "2026-12-04T03:49:02.956742+00:00",
-  "market_snapshot_sha256": "27adb2af5628a1910036e0bd2fbc383723f9830f70090a01ed61055b0f34bd50",
+  "market_retrieved_at": "2026-12-05T11:25:48.411332+00:00",
+  "market_snapshot_sha256": "1e9ea69c2ec75cef4367a6a31b8abfa9c14d25e751ee66cff9c944ad7184cc76",
   "calendar": {
-    "as_of": "2026-12-03",
-    "target_session": "2026-12-04",
-    "first_session_of_week": false,
+    "as_of": "2026-12-04",
+    "target_session": "2026-12-07",
+    "first_session_of_week": true,
     "exchange": "XNYS",
-    "close_time": "2026-12-03T21:00:00+00:00"
+    "close_time": "2026-12-04T21:00:00+00:00"
   },
   "snapshot_file": "market_snapshot.json",
   "starting_capital": 40000,
@@ -29,7 +29,7 @@
       "account": {
         "schema_version": 1,
         "source": "HYPOTHETICAL_DEMONSTRATION",
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "currency": "USD",
         "cash": 40000.0,
         "equity": 40000.0,
@@ -49,16 +49,15 @@
           ],
           "category": "Technical filter failed",
           "technical_status": "Technical filter failed",
-          "close": 47.49,
-          "price_date": "2026-12-03",
+          "close": 46.8,
+          "price_date": "2026-12-04",
           "observation_window": {
-            "window_start": "2026-09-17",
-            "window_end": "2026-12-03",
+            "window_start": "2026-09-18",
+            "window_end": "2026-12-04",
             "expected_sessions": 55,
             "valid_closes": 55,
             "missing_dates": [],
             "sma20_dates": [
-              "2026-11-05",
               "2026-11-06",
               "2026-11-09",
               "2026-11-10",
@@ -77,10 +76,10 @@
               "2026-11-30",
               "2026-12-01",
               "2026-12-02",
-              "2026-12-03"
+              "2026-12-03",
+              "2026-12-04"
             ],
             "sma50_dates": [
-              "2026-09-24",
               "2026-09-25",
               "2026-09-28",
               "2026-09-29",
@@ -129,13 +128,10 @@
               "2026-11-30",
               "2026-12-01",
               "2026-12-02",
-              "2026-12-03"
+              "2026-12-03",
+              "2026-12-04"
             ],
             "hv20_return_pairs": [
-              [
-                "2026-11-04",
-                "2026-11-05"
-              ],
               [
                 "2026-11-05",
                 "2026-11-06"
@@ -211,14 +207,18 @@
               [
                 "2026-12-02",
                 "2026-12-03"
+              ],
+              [
+                "2026-12-03",
+                "2026-12-04"
               ]
             ],
-            "r5_anchor_date": "2026-11-25"
+            "r5_anchor_date": "2026-11-27"
           },
-          "sma20": 49.2145,
-          "sma50": 51.1854,
-          "hv20": 0.24846427058241552,
-          "r5": -0.021631644004944328,
+          "sma20": 49.0665,
+          "sma50": 51.0008,
+          "hv20": 0.22059799050324702,
+          "r5": -0.04626044426329734,
           "filters": {
             "trend": false,
             "volatility": true,
@@ -240,16 +240,15 @@
           ],
           "category": "Proposed order",
           "technical_status": "Technical filter passed",
-          "close": 94.85,
-          "price_date": "2026-12-03",
+          "close": 95.72,
+          "price_date": "2026-12-04",
           "observation_window": {
-            "window_start": "2026-09-17",
-            "window_end": "2026-12-03",
+            "window_start": "2026-09-18",
+            "window_end": "2026-12-04",
             "expected_sessions": 55,
             "valid_closes": 55,
             "missing_dates": [],
             "sma20_dates": [
-              "2026-11-05",
               "2026-11-06",
               "2026-11-09",
               "2026-11-10",
@@ -268,10 +267,10 @@
               "2026-11-30",
               "2026-12-01",
               "2026-12-02",
-              "2026-12-03"
+              "2026-12-03",
+              "2026-12-04"
             ],
             "sma50_dates": [
-              "2026-09-24",
               "2026-09-25",
               "2026-09-28",
               "2026-09-29",
@@ -320,13 +319,10 @@
               "2026-11-30",
               "2026-12-01",
               "2026-12-02",
-              "2026-12-03"
+              "2026-12-03",
+              "2026-12-04"
             ],
             "hv20_return_pairs": [
-              [
-                "2026-11-04",
-                "2026-11-05"
-              ],
               [
                 "2026-11-05",
                 "2026-11-06"
@@ -402,14 +398,18 @@
               [
                 "2026-12-02",
                 "2026-12-03"
+              ],
+              [
+                "2026-12-03",
+                "2026-12-04"
               ]
             ],
-            "r5_anchor_date": "2026-11-25"
+            "r5_anchor_date": "2026-11-27"
           },
-          "sma20": 96.794,
-          "sma50": 93.0424,
-          "hv20": 0.17306123463152495,
-          "r5": -0.028076647197458837,
+          "sma20": 96.7935,
+          "sma50": 93.1948,
+          "hv20": 0.1763935249905622,
+          "r5": -0.017248459958932316,
           "filters": {
             "trend": true,
             "volatility": true,
@@ -422,13 +422,13 @@
             "cost_basis": null
           },
           "candidate": {
-            "ric": "KOX112609200.U",
+            "ric": "KOX112609300.U",
             "type": "put",
-            "strike": 92.0,
+            "strike": 93.0,
             "expiry": "2026-12-11",
             "multiplier": 100,
             "terms_verified": true,
-            "observed_on": "2026-12-03",
+            "observed_on": "2026-12-04",
             "delta": null,
             "delta_date": null,
             "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root",
@@ -439,12 +439,12 @@
             "reasons": [],
             "equity": 40000.0,
             "cash": 40000.0,
-            "exposure": 9200.0,
-            "put_collateral": 9200.0,
-            "uncommitted_cash": 30800.0,
+            "exposure": 9300.0,
+            "put_collateral": 9300.0,
+            "uncommitted_cash": 30700.0,
             "by_ticker": {
               "BAC": 0.0,
-              "KO": 9200.0,
+              "KO": 9300.0,
               "PFE": 0.0,
               "F": 0.0
             }
@@ -459,16 +459,15 @@
           ],
           "category": "Technical filter failed",
           "technical_status": "Technical filter failed",
-          "close": 28.32,
-          "price_date": "2026-12-03",
+          "close": 28.86,
+          "price_date": "2026-12-04",
           "observation_window": {
-            "window_start": "2026-09-17",
-            "window_end": "2026-12-03",
+            "window_start": "2026-09-18",
+            "window_end": "2026-12-04",
             "expected_sessions": 55,
             "valid_closes": 55,
             "missing_dates": [],
             "sma20_dates": [
-              "2026-11-05",
               "2026-11-06",
               "2026-11-09",
               "2026-11-10",
@@ -487,10 +486,10 @@
               "2026-11-30",
               "2026-12-01",
               "2026-12-02",
-              "2026-12-03"
+              "2026-12-03",
+              "2026-12-04"
             ],
             "sma50_dates": [
-              "2026-09-24",
               "2026-09-25",
               "2026-09-28",
               "2026-09-29",
@@ -539,13 +538,10 @@
               "2026-11-30",
               "2026-12-01",
               "2026-12-02",
-              "2026-12-03"
+              "2026-12-03",
+              "2026-12-04"
             ],
             "hv20_return_pairs": [
-              [
-                "2026-11-04",
-                "2026-11-05"
-              ],
               [
                 "2026-11-05",
                 "2026-11-06"
@@ -621,14 +617,18 @@
               [
                 "2026-12-02",
                 "2026-12-03"
+              ],
+              [
+                "2026-12-03",
+                "2026-12-04"
               ]
             ],
-            "r5_anchor_date": "2026-11-25"
+            "r5_anchor_date": "2026-11-27"
           },
-          "sma20": 28.5995,
-          "sma50": 28.9156,
-          "hv20": 0.228503712489817,
-          "r5": -0.004919184820801115,
+          "sma20": 28.5485,
+          "sma50": 28.9246,
+          "hv20": 0.22101055155235877,
+          "r5": 0.01192145862552585,
           "filters": {
             "trend": false,
             "volatility": true,
@@ -650,16 +650,15 @@
           ],
           "category": "Technical filter failed",
           "technical_status": "Technical filter failed",
-          "close": 11.32,
-          "price_date": "2026-12-03",
+          "close": 11.98,
+          "price_date": "2026-12-04",
           "observation_window": {
-            "window_start": "2026-09-17",
-            "window_end": "2026-12-03",
+            "window_start": "2026-09-18",
+            "window_end": "2026-12-04",
             "expected_sessions": 55,
             "valid_closes": 55,
             "missing_dates": [],
             "sma20_dates": [
-              "2026-11-05",
               "2026-11-06",
               "2026-11-09",
               "2026-11-10",
@@ -678,10 +677,10 @@
               "2026-11-30",
               "2026-12-01",
               "2026-12-02",
-              "2026-12-03"
+              "2026-12-03",
+              "2026-12-04"
             ],
             "sma50_dates": [
-              "2026-09-24",
               "2026-09-25",
               "2026-09-28",
               "2026-09-29",
@@ -730,13 +729,10 @@
               "2026-11-30",
               "2026-12-01",
               "2026-12-02",
-              "2026-12-03"
+              "2026-12-03",
+              "2026-12-04"
             ],
             "hv20_return_pairs": [
-              [
-                "2026-11-04",
-                "2026-11-05"
-              ],
               [
                 "2026-11-05",
                 "2026-11-06"
@@ -812,14 +808,18 @@
               [
                 "2026-12-02",
                 "2026-12-03"
+              ],
+              [
+                "2026-12-03",
+                "2026-12-04"
               ]
             ],
-            "r5_anchor_date": "2026-11-25"
+            "r5_anchor_date": "2026-11-27"
           },
-          "sma20": 11.8975,
-          "sma50": 12.0686,
-          "hv20": 0.37019323235954826,
-          "r5": -0.06984387838948225,
+          "sma20": 11.87,
+          "sma50": 12.0562,
+          "hv20": 0.43020695388742747,
+          "r5": -0.02838605028386043,
           "filters": {
             "trend": false,
             "volatility": true,
@@ -838,12 +838,12 @@
         "reasons": [],
         "equity": 40000.0,
         "cash": 40000.0,
-        "exposure": 9200.0,
-        "put_collateral": 9200.0,
-        "uncommitted_cash": 30800.0,
+        "exposure": 9300.0,
+        "put_collateral": 9300.0,
+        "uncommitted_cash": 30700.0,
         "by_ticker": {
           "BAC": 0.0,
-          "KO": 9200.0,
+          "KO": 9300.0,
           "PFE": 0.0,
           "F": 0.0
         }
@@ -865,15 +865,15 @@
       },
       "proposed_orders": [
         {
-          "id": "fin535-demo-ko-put-2026-12-04",
-          "for": "2026-12-04",
+          "id": "fin535-demo-ko-put-2026-12-07",
+          "for": "2026-12-07",
           "order_type": "mkt",
           "action": "SHT",
           "qty": 1,
           "underlying": 8894,
           "contract": "put",
           "expiry": "2026-12-11",
-          "strike": 92.0,
+          "strike": 93.0,
           "ref": "prev_close"
         }
       ],
@@ -885,34 +885,34 @@
       "account": {
         "schema_version": 1,
         "source": "HYPOTHETICAL_DEMONSTRATION",
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "currency": "USD",
-        "cash": 21802.0,
+        "cash": 21664.0,
         "equity": 40000.0,
         "positions": [
           {
             "ticker": "BAC",
             "kind": "stock",
             "quantity": 100,
-            "cost_basis": 47.49
+            "cost_basis": 46.8
           },
           {
             "ticker": "KO",
             "kind": "stock",
             "quantity": 100,
-            "cost_basis": 94.85
+            "cost_basis": 95.72
           },
           {
             "ticker": "PFE",
             "kind": "stock",
             "quantity": 100,
-            "cost_basis": 28.32
+            "cost_basis": 28.86
           },
           {
             "ticker": "F",
             "kind": "stock",
             "quantity": 100,
-            "cost_basis": 11.32
+            "cost_basis": 11.98
           }
         ],
         "resolved_order_ids": []
@@ -930,16 +930,15 @@
           ],
           "category": "Proposed order",
           "technical_status": "Technical filter failed",
-          "close": 47.49,
-          "price_date": "2026-12-03",
+          "close": 46.8,
+          "price_date": "2026-12-04",
           "observation_window": {
-            "window_start": "2026-09-17",
-            "window_end": "2026-12-03",
+            "window_start": "2026-09-18",
+            "window_end": "2026-12-04",
             "expected_sessions": 55,
             "valid_closes": 55,
             "missing_dates": [],
             "sma20_dates": [
-              "2026-11-05",
               "2026-11-06",
               "2026-11-09",
               "2026-11-10",
@@ -958,10 +957,10 @@
               "2026-11-30",
               "2026-12-01",
               "2026-12-02",
-              "2026-12-03"
+              "2026-12-03",
+              "2026-12-04"
             ],
             "sma50_dates": [
-              "2026-09-24",
               "2026-09-25",
               "2026-09-28",
               "2026-09-29",
@@ -1010,13 +1009,10 @@
               "2026-11-30",
               "2026-12-01",
               "2026-12-02",
-              "2026-12-03"
+              "2026-12-03",
+              "2026-12-04"
             ],
             "hv20_return_pairs": [
-              [
-                "2026-11-04",
-                "2026-11-05"
-              ],
               [
                 "2026-11-05",
                 "2026-11-06"
@@ -1092,14 +1088,18 @@
               [
                 "2026-12-02",
                 "2026-12-03"
+              ],
+              [
+                "2026-12-03",
+                "2026-12-04"
               ]
             ],
-            "r5_anchor_date": "2026-11-25"
+            "r5_anchor_date": "2026-11-27"
           },
-          "sma20": 49.2145,
-          "sma50": 51.1854,
-          "hv20": 0.24846427058241552,
-          "r5": -0.021631644004944328,
+          "sma20": 49.0665,
+          "sma50": 51.0008,
+          "hv20": 0.22059799050324702,
+          "r5": -0.04626044426329734,
           "filters": {
             "trend": false,
             "volatility": true,
@@ -1109,16 +1109,16 @@
             "shares": 100,
             "put": 0,
             "call": 0,
-            "cost_basis": 47.49
+            "cost_basis": 46.8
           },
           "candidate": {
-            "ric": "BACL112604850.U",
+            "ric": "BACL112604800.U",
             "type": "call",
-            "strike": 48.5,
+            "strike": 48.0,
             "expiry": "2026-12-11",
             "multiplier": 100,
             "terms_verified": true,
-            "observed_on": "2026-12-03",
+            "observed_on": "2026-12-04",
             "delta": null,
             "delta_date": null,
             "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root",
@@ -1128,15 +1128,15 @@
             "passed": true,
             "reasons": [],
             "equity": 40000.0,
-            "cash": 21802.0,
-            "exposure": 18198.0,
+            "cash": 21664.0,
+            "exposure": 18336.0,
             "put_collateral": 0.0,
-            "uncommitted_cash": 21802.0,
+            "uncommitted_cash": 21664.0,
             "by_ticker": {
-              "BAC": 4749.0,
-              "KO": 9485.0,
-              "PFE": 2832.0,
-              "F": 1132.0
+              "BAC": 4680.0,
+              "KO": 9572.0,
+              "PFE": 2886.0,
+              "F": 1198.0
             }
           }
         },
@@ -1149,16 +1149,15 @@
           ],
           "category": "Proposed order",
           "technical_status": "Technical filter passed",
-          "close": 94.85,
-          "price_date": "2026-12-03",
+          "close": 95.72,
+          "price_date": "2026-12-04",
           "observation_window": {
-            "window_start": "2026-09-17",
-            "window_end": "2026-12-03",
+            "window_start": "2026-09-18",
+            "window_end": "2026-12-04",
             "expected_sessions": 55,
             "valid_closes": 55,
             "missing_dates": [],
             "sma20_dates": [
-              "2026-11-05",
               "2026-11-06",
               "2026-11-09",
               "2026-11-10",
@@ -1177,10 +1176,10 @@
               "2026-11-30",
               "2026-12-01",
               "2026-12-02",
-              "2026-12-03"
+              "2026-12-03",
+              "2026-12-04"
             ],
             "sma50_dates": [
-              "2026-09-24",
               "2026-09-25",
               "2026-09-28",
               "2026-09-29",
@@ -1229,13 +1228,10 @@
               "2026-11-30",
               "2026-12-01",
               "2026-12-02",
-              "2026-12-03"
+              "2026-12-03",
+              "2026-12-04"
             ],
             "hv20_return_pairs": [
-              [
-                "2026-11-04",
-                "2026-11-05"
-              ],
               [
                 "2026-11-05",
                 "2026-11-06"
@@ -1311,14 +1307,18 @@
               [
                 "2026-12-02",
                 "2026-12-03"
+              ],
+              [
+                "2026-12-03",
+                "2026-12-04"
               ]
             ],
-            "r5_anchor_date": "2026-11-25"
+            "r5_anchor_date": "2026-11-27"
           },
-          "sma20": 96.794,
-          "sma50": 93.0424,
-          "hv20": 0.17306123463152495,
-          "r5": -0.028076647197458837,
+          "sma20": 96.7935,
+          "sma50": 93.1948,
+          "hv20": 0.1763935249905622,
+          "r5": -0.017248459958932316,
           "filters": {
             "trend": true,
             "volatility": true,
@@ -1328,16 +1328,16 @@
             "shares": 100,
             "put": 0,
             "call": 0,
-            "cost_basis": 94.85
+            "cost_basis": 95.72
           },
           "candidate": {
-            "ric": "KOL112609700.U",
+            "ric": "KOL112609800.U",
             "type": "call",
-            "strike": 97.0,
+            "strike": 98.0,
             "expiry": "2026-12-11",
             "multiplier": 100,
             "terms_verified": true,
-            "observed_on": "2026-12-03",
+            "observed_on": "2026-12-04",
             "delta": null,
             "delta_date": null,
             "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root",
@@ -1347,15 +1347,15 @@
             "passed": true,
             "reasons": [],
             "equity": 40000.0,
-            "cash": 21802.0,
-            "exposure": 18198.0,
+            "cash": 21664.0,
+            "exposure": 18336.0,
             "put_collateral": 0.0,
-            "uncommitted_cash": 21802.0,
+            "uncommitted_cash": 21664.0,
             "by_ticker": {
-              "BAC": 4749.0,
-              "KO": 9485.0,
-              "PFE": 2832.0,
-              "F": 1132.0
+              "BAC": 4680.0,
+              "KO": 9572.0,
+              "PFE": 2886.0,
+              "F": 1198.0
             }
           }
         },
@@ -1368,16 +1368,15 @@
           ],
           "category": "Proposed order",
           "technical_status": "Technical filter failed",
-          "close": 28.32,
-          "price_date": "2026-12-03",
+          "close": 28.86,
+          "price_date": "2026-12-04",
           "observation_window": {
-            "window_start": "2026-09-17",
-            "window_end": "2026-12-03",
+            "window_start": "2026-09-18",
+            "window_end": "2026-12-04",
             "expected_sessions": 55,
             "valid_closes": 55,
             "missing_dates": [],
             "sma20_dates": [
-              "2026-11-05",
               "2026-11-06",
               "2026-11-09",
               "2026-11-10",
@@ -1396,10 +1395,10 @@
               "2026-11-30",
               "2026-12-01",
               "2026-12-02",
-              "2026-12-03"
+              "2026-12-03",
+              "2026-12-04"
             ],
             "sma50_dates": [
-              "2026-09-24",
               "2026-09-25",
               "2026-09-28",
               "2026-09-29",
@@ -1448,13 +1447,10 @@
               "2026-11-30",
               "2026-12-01",
               "2026-12-02",
-              "2026-12-03"
+              "2026-12-03",
+              "2026-12-04"
             ],
             "hv20_return_pairs": [
-              [
-                "2026-11-04",
-                "2026-11-05"
-              ],
               [
                 "2026-11-05",
                 "2026-11-06"
@@ -1530,14 +1526,18 @@
               [
                 "2026-12-02",
                 "2026-12-03"
+              ],
+              [
+                "2026-12-03",
+                "2026-12-04"
               ]
             ],
-            "r5_anchor_date": "2026-11-25"
+            "r5_anchor_date": "2026-11-27"
           },
-          "sma20": 28.5995,
-          "sma50": 28.9156,
-          "hv20": 0.228503712489817,
-          "r5": -0.004919184820801115,
+          "sma20": 28.5485,
+          "sma50": 28.9246,
+          "hv20": 0.22101055155235877,
+          "r5": 0.01192145862552585,
           "filters": {
             "trend": false,
             "volatility": true,
@@ -1547,16 +1547,16 @@
             "shares": 100,
             "put": 0,
             "call": 0,
-            "cost_basis": 28.32
+            "cost_basis": 28.86
           },
           "candidate": {
-            "ric": "PFEL112602950.U",
+            "ric": "PFEL112603000.U",
             "type": "call",
-            "strike": 29.5,
+            "strike": 30.0,
             "expiry": "2026-12-11",
             "multiplier": 100,
             "terms_verified": true,
-            "observed_on": "2026-12-03",
+            "observed_on": "2026-12-04",
             "delta": null,
             "delta_date": null,
             "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root",
@@ -1566,15 +1566,15 @@
             "passed": true,
             "reasons": [],
             "equity": 40000.0,
-            "cash": 21802.0,
-            "exposure": 18198.0,
+            "cash": 21664.0,
+            "exposure": 18336.0,
             "put_collateral": 0.0,
-            "uncommitted_cash": 21802.0,
+            "uncommitted_cash": 21664.0,
             "by_ticker": {
-              "BAC": 4749.0,
-              "KO": 9485.0,
-              "PFE": 2832.0,
-              "F": 1132.0
+              "BAC": 4680.0,
+              "KO": 9572.0,
+              "PFE": 2886.0,
+              "F": 1198.0
             }
           }
         },
@@ -1587,16 +1587,15 @@
           ],
           "category": "Proposed order",
           "technical_status": "Technical filter failed",
-          "close": 11.32,
-          "price_date": "2026-12-03",
+          "close": 11.98,
+          "price_date": "2026-12-04",
           "observation_window": {
-            "window_start": "2026-09-17",
-            "window_end": "2026-12-03",
+            "window_start": "2026-09-18",
+            "window_end": "2026-12-04",
             "expected_sessions": 55,
             "valid_closes": 55,
             "missing_dates": [],
             "sma20_dates": [
-              "2026-11-05",
               "2026-11-06",
               "2026-11-09",
               "2026-11-10",
@@ -1615,10 +1614,10 @@
               "2026-11-30",
               "2026-12-01",
               "2026-12-02",
-              "2026-12-03"
+              "2026-12-03",
+              "2026-12-04"
             ],
             "sma50_dates": [
-              "2026-09-24",
               "2026-09-25",
               "2026-09-28",
               "2026-09-29",
@@ -1667,13 +1666,10 @@
               "2026-11-30",
               "2026-12-01",
               "2026-12-02",
-              "2026-12-03"
+              "2026-12-03",
+              "2026-12-04"
             ],
             "hv20_return_pairs": [
-              [
-                "2026-11-04",
-                "2026-11-05"
-              ],
               [
                 "2026-11-05",
                 "2026-11-06"
@@ -1749,14 +1745,18 @@
               [
                 "2026-12-02",
                 "2026-12-03"
+              ],
+              [
+                "2026-12-03",
+                "2026-12-04"
               ]
             ],
-            "r5_anchor_date": "2026-11-25"
+            "r5_anchor_date": "2026-11-27"
           },
-          "sma20": 11.8975,
-          "sma50": 12.0686,
-          "hv20": 0.37019323235954826,
-          "r5": -0.06984387838948225,
+          "sma20": 11.87,
+          "sma50": 12.0562,
+          "hv20": 0.43020695388742747,
+          "r5": -0.02838605028386043,
           "filters": {
             "trend": false,
             "volatility": true,
@@ -1766,16 +1766,16 @@
             "shares": 100,
             "put": 0,
             "call": 0,
-            "cost_basis": 11.32
+            "cost_basis": 11.98
           },
           "candidate": {
-            "ric": "FL112601250.U",
+            "ric": "FL112601300.U",
             "type": "call",
-            "strike": 12.5,
+            "strike": 13.0,
             "expiry": "2026-12-11",
             "multiplier": 100,
             "terms_verified": true,
-            "observed_on": "2026-12-03",
+            "observed_on": "2026-12-04",
             "delta": null,
             "delta_date": null,
             "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root",
@@ -1785,15 +1785,15 @@
             "passed": true,
             "reasons": [],
             "equity": 40000.0,
-            "cash": 21802.0,
-            "exposure": 18198.0,
+            "cash": 21664.0,
+            "exposure": 18336.0,
             "put_collateral": 0.0,
-            "uncommitted_cash": 21802.0,
+            "uncommitted_cash": 21664.0,
             "by_ticker": {
-              "BAC": 4749.0,
-              "KO": 9485.0,
-              "PFE": 2832.0,
-              "F": 1132.0
+              "BAC": 4680.0,
+              "KO": 9572.0,
+              "PFE": 2886.0,
+              "F": 1198.0
             }
           }
         }
@@ -1802,79 +1802,79 @@
         "passed": true,
         "reasons": [],
         "equity": 40000.0,
-        "cash": 21802.0,
-        "exposure": 18198.0,
+        "cash": 21664.0,
+        "exposure": 18336.0,
         "put_collateral": 0.0,
-        "uncommitted_cash": 21802.0,
+        "uncommitted_cash": 21664.0,
         "by_ticker": {
-          "BAC": 4749.0,
-          "KO": 9485.0,
-          "PFE": 2832.0,
-          "F": 1132.0
+          "BAC": 4680.0,
+          "KO": 9572.0,
+          "PFE": 2886.0,
+          "F": 1198.0
         }
       },
       "capital_before": {
         "passed": true,
         "reasons": [],
         "equity": 40000.0,
-        "cash": 21802.0,
-        "exposure": 18198.0,
+        "cash": 21664.0,
+        "exposure": 18336.0,
         "put_collateral": 0.0,
-        "uncommitted_cash": 21802.0,
+        "uncommitted_cash": 21664.0,
         "by_ticker": {
-          "BAC": 4749.0,
-          "KO": 9485.0,
-          "PFE": 2832.0,
-          "F": 1132.0
+          "BAC": 4680.0,
+          "KO": 9572.0,
+          "PFE": 2886.0,
+          "F": 1198.0
         }
       },
       "proposed_orders": [
         {
-          "id": "fin535-demo-ko-call-2026-12-04",
-          "for": "2026-12-04",
+          "id": "fin535-demo-ko-call-2026-12-07",
+          "for": "2026-12-07",
           "order_type": "mkt",
           "action": "SHT",
           "qty": 1,
           "underlying": 8894,
           "contract": "call",
           "expiry": "2026-12-11",
-          "strike": 97.0,
+          "strike": 98.0,
           "ref": "prev_close"
         },
         {
-          "id": "fin535-demo-pfe-call-2026-12-04",
-          "for": "2026-12-04",
-          "order_type": "mkt",
-          "action": "SHT",
-          "qty": 1,
-          "underlying": 11031,
-          "contract": "call",
-          "expiry": "2026-12-11",
-          "strike": 29.5,
-          "ref": "prev_close"
-        },
-        {
-          "id": "fin535-demo-bac-call-2026-12-04",
-          "for": "2026-12-04",
+          "id": "fin535-demo-bac-call-2026-12-07",
+          "for": "2026-12-07",
           "order_type": "mkt",
           "action": "SHT",
           "qty": 1,
           "underlying": 10098,
           "contract": "call",
           "expiry": "2026-12-11",
-          "strike": 48.5,
+          "strike": 48.0,
           "ref": "prev_close"
         },
         {
-          "id": "fin535-demo-f-call-2026-12-04",
-          "for": "2026-12-04",
+          "id": "fin535-demo-pfe-call-2026-12-07",
+          "for": "2026-12-07",
+          "order_type": "mkt",
+          "action": "SHT",
+          "qty": 1,
+          "underlying": 11031,
+          "contract": "call",
+          "expiry": "2026-12-11",
+          "strike": 30.0,
+          "ref": "prev_close"
+        },
+        {
+          "id": "fin535-demo-f-call-2026-12-07",
+          "for": "2026-12-07",
           "order_type": "mkt",
           "action": "SHT",
           "qty": 1,
           "underlying": 9599491,
           "contract": "call",
           "expiry": "2026-12-11",
-          "strike": 12.5,
+          "strike": 13.0,
           "ref": "prev_close"
         }
       ],

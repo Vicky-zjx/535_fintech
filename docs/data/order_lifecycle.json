@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "scope": "proposal_lifecycle_not_execution_history",
-  "as_of": "2026-12-03",
-  "target_session": "2026-12-04",
-  "evaluation_attempted_at": "2026-12-04T03:49:02.956742+00:00",
-  "market_retrieved_at": "2026-12-04T03:49:02.956742+00:00",
+  "as_of": "2026-12-04",
+  "target_session": "2026-12-07",
+  "evaluation_attempted_at": "2026-12-05T11:25:48.411332+00:00",
+  "market_retrieved_at": "2026-12-05T11:25:48.411332+00:00",
   "history_sha256": "7806db59c385799836edae828c3ffce430d84588db0b83e1f4223391c888d6c5",
   "orders_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-  "status_sha256": "c7709029224d597ddfbfb698e91e1dd746c573ad99868e7987f6469fb84d5721",
+  "status_sha256": "468fa792b76acd69733da65883af82db10c846e50328af5bdfca6ed3fd590abc",
   "records": [
     {
       "order": {
@@ -65,25 +65,25 @@
     "weekly_cap_preserved": true,
     "status": "success",
     "calendar": {
-      "as_of": "2026-12-03",
-      "target_session": "2026-12-04",
-      "first_session_of_week": false,
+      "as_of": "2026-12-04",
+      "target_session": "2026-12-07",
+      "first_session_of_week": true,
       "exchange": "XNYS",
-      "close_time": "2026-12-03T21:00:00+00:00"
+      "close_time": "2026-12-04T21:00:00+00:00"
     },
-    "market_retrieved_at": "2026-12-04T03:49:02.956742+00:00",
-    "market_snapshot_sha256": "27adb2af5628a1910036e0bd2fbc383723f9830f70090a01ed61055b0f34bd50",
+    "market_retrieved_at": "2026-12-05T11:25:48.411332+00:00",
+    "market_snapshot_sha256": "1e9ea69c2ec75cef4367a6a31b8abfa9c14d25e751ee66cff9c944ad7184cc76",
     "capital": {
       "passed": true,
       "reasons": [],
       "equity": 40000.0,
       "cash": 40000.0,
-      "exposure": 9200.0,
-      "put_collateral": 9200.0,
-      "uncommitted_cash": 30800.0,
+      "exposure": 9300.0,
+      "put_collateral": 9300.0,
+      "uncommitted_cash": 30700.0,
       "by_ticker": {
         "BAC": 0.0,
-        "KO": 9200.0,
+        "KO": 9300.0,
         "PFE": 0.0,
         "F": 0.0
       }
@@ -125,7 +125,7 @@
     "candidates": [
       {
         "ticker": "KO",
-        "strike": 92.0,
+        "strike": 93.0,
         "expiry": "2026-12-11",
         "contract": "put",
         "qty": 1
