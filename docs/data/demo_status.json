@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "mode": "demonstration",
-  "generated_at": "2026-12-05T11:26:07.580536+00:00",
+  "generated_at": "2026-12-06T11:16:24.058193+00:00",
   "strategy_revision": "gap-aware-flexible-weekly-v2",
   "label": "DEMONSTRATION ONLY \u2014 hypothetical accounts, not actual Sanji account orders",
   "market_source": "Retained real LSEG API response replay; not a new query or backtest",
-  "market_retrieved_at": "2026-12-05T11:25:48.411332+00:00",
-  "market_snapshot_sha256": "1e9ea69c2ec75cef4367a6a31b8abfa9c14d25e751ee66cff9c944ad7184cc76",
+  "market_retrieved_at": "2026-12-06T11:16:06.361597+00:00",
+  "market_snapshot_sha256": "497d54f225f279900a0574f9e66375adae6b82fff1d823b91cd761c13c2b6b8f",
   "calendar": {
     "as_of": "2026-12-04",
     "target_session": "2026-12-07",
