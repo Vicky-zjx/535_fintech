@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-07T12:32:14.975286+00:00",
+  "attempted_at": "2026-12-08T13:53:58.680495+00:00",
   "context": "GitHub Actions",
   "upstream_conclusion": "success",
   "status": "success",
   "reason": null,
-  "evidence_generated_at": "2026-12-07T12:32:14.975286+00:00",
-  "market_snapshot_sha256": "dba746d6c4a10a74f51ec63f8f6605a47d9bda55364fc124035aa23adf442808",
+  "evidence_generated_at": "2026-12-08T13:53:58.680495+00:00",
+  "market_snapshot_sha256": "966d992c518e40f8c70c0f08f861968cf1e7fccff7979becaefb06683f3bdbad",
   "forward_storage_warning": null
 }
