@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "scope": "proposal_lifecycle_not_execution_history",
-  "as_of": "2026-12-07",
-  "target_session": "2026-12-08",
-  "evaluation_attempted_at": "2026-12-08T13:52:18.297569+00:00",
-  "market_retrieved_at": "2026-12-08T13:52:18.297569+00:00",
+  "as_of": null,
+  "target_session": null,
+  "evaluation_attempted_at": "2026-12-09T15:50:50.576815+00:00",
+  "market_retrieved_at": null,
   "history_sha256": "7806db59c385799836edae828c3ffce430d84588db0b83e1f4223391c888d6c5",
   "orders_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-  "status_sha256": "777bd6f3efb5a9f1427c11981544dcc8278c257c15374c44bc96f4af72364d9e",
+  "status_sha256": "68e04ceb206400dc50e38c4dd7a1510cab9103b35fcd01d0de0cc4f2713aa6de",
   "records": [
     {
       "order": {
@@ -23,10 +23,10 @@
         "ref": "prev_close"
       },
       "ticker": "KO",
-      "status": "previous_unconfirmed",
+      "status": "unconfirmed",
       "execution_status": "unknown",
       "resolution": null,
-      "option_expiry_passed": true,
+      "option_expiry_passed": false,
       "reserved_put_collateral": 9600.0,
       "ticker_locked": true
     },
@@ -44,10 +44,10 @@
         "ref": "prev_close"
       },
       "ticker": "PFE",
-      "status": "previous_unconfirmed",
+      "status": "unconfirmed",
       "execution_status": "unknown",
       "resolution": null,
-      "option_expiry_passed": true,
+      "option_expiry_passed": false,
       "reserved_put_collateral": 2800.0,
       "ticker_locked": true
     }
@@ -63,73 +63,7 @@
     "reservations_released": false,
     "assumption": "Only IF all unresolved proposals were confirmed never executed and no other account activity occurred. This is not established fact or a reset of the ongoing account.",
     "weekly_cap_preserved": true,
-    "status": "success",
-    "calendar": {
-      "as_of": "2026-12-07",
-      "target_session": "2026-12-08",
-      "first_session_of_week": false,
-      "exchange": "XNYS",
-      "close_time": "2026-12-07T21:00:00+00:00"
-    },
-    "market_retrieved_at": "2026-12-08T13:52:18.297569+00:00",
-    "market_snapshot_sha256": "966d992c518e40f8c70c0f08f861968cf1e7fccff7979becaefb06683f3bdbad",
-    "capital": {
-      "passed": true,
-      "reasons": [],
-      "equity": 40000.0,
-      "cash": 40000.0,
-      "exposure": 9300.0,
-      "put_collateral": 9300.0,
-      "uncommitted_cash": 30700.0,
-      "by_ticker": {
-        "BAC": 0.0,
-        "KO": 9300.0,
-        "PFE": 0.0,
-        "F": 0.0
-      }
-    },
-    "decisions": [
-      {
-        "ticker": "BAC",
-        "technical_status": "Technical filter failed",
-        "category": "Technical filter failed",
-        "reasons": [
-          "trend filter failed"
-        ]
-      },
-      {
-        "ticker": "KO",
-        "technical_status": "Technical filter passed",
-        "category": "Proposed order",
-        "reasons": [
-          "Fallback: observed strike nearest 3% OTM; not 25-delta"
-        ]
-      },
-      {
-        "ticker": "PFE",
-        "technical_status": "Technical filter failed",
-        "category": "Technical filter failed",
-        "reasons": [
-          "trend filter failed"
-        ]
-      },
-      {
-        "ticker": "F",
-        "technical_status": "Technical filter failed",
-        "category": "Technical filter failed",
-        "reasons": [
-          "trend filter failed"
-        ]
-      }
-    ],
-    "candidates": [
-      {
-        "ticker": "KO",
-        "strike": 93.0,
-        "expiry": "2026-12-18",
-        "contract": "put",
-        "qty": 1
-      }
-    ]
+    "status": "unavailable",
+    "reason": "Requires a successful course-only evaluation; no authoritative book is replaced"
   }
 }
