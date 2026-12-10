@@ -3,11 +3,11 @@
   "scope": "proposal_lifecycle_not_execution_history",
   "as_of": null,
   "target_session": null,
-  "evaluation_attempted_at": "2026-12-09T15:50:50.576815+00:00",
+  "evaluation_attempted_at": "2026-12-10T17:35:31.702975+00:00",
   "market_retrieved_at": null,
   "history_sha256": "7806db59c385799836edae828c3ffce430d84588db0b83e1f4223391c888d6c5",
   "orders_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-  "status_sha256": "68e04ceb206400dc50e38c4dd7a1510cab9103b35fcd01d0de0cc4f2713aa6de",
+  "status_sha256": "873155d55f908e8510e1cad17842472f2ab92dc0df51f4fae996b89a46a0409c",
   "records": [
     {
       "order": {
