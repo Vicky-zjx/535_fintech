@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-09T15:51:56.690162+00:00",
+  "attempted_at": "2026-12-10T17:36:32.931553+00:00",
   "context": "GitHub Actions",
   "upstream_conclusion": "failure",
   "status": "failed",
