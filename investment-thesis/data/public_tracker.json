@@ -24,10 +24,10 @@
     "warmup_sessions_requested": 55,
     "expected_sample_sessions": 754
   },
-  "market_retrieved_at": "2026-12-12T17:37:53.786936+00:00",
-  "market_snapshot_sha256": "1fd3ad5c48717e966bf969fb807b8eed1e19d50b14e24d630235caf2c792a126",
-  "historical_signals_sha256": "357857a96fca59b0c23cf89b454e9b1de93d2f2ae8e22fa527dcdd78a1cd99a4",
-  "historical_generated_at": "2026-12-12T17:38:31.617188+00:00",
+  "market_retrieved_at": "2026-12-13T16:56:15.602080+00:00",
+  "market_snapshot_sha256": "408b9f60718a19a6bbae9665b178705cbe2e7b88c4155382d50caf687987061e",
+  "historical_signals_sha256": "0a106a865178f02d2ff920753e9b9cc6709ef7d55e5a739554874020c8ff280d",
+  "historical_generated_at": "2026-12-13T16:57:05.478724+00:00",
   "coverage": {
     "BAC": {
       "observed": 748,
@@ -98012,8 +98012,8 @@
       {
         "path": "docs/data/market_snapshot.json",
         "status": "inventoried",
-        "sha256": "1fd3ad5c48717e966bf969fb807b8eed1e19d50b14e24d630235caf2c792a126",
-        "retrieved_at": "2026-12-12T17:37:53.786936+00:00",
+        "sha256": "408b9f60718a19a6bbae9665b178705cbe2e7b88c4155382d50caf687987061e",
+        "retrieved_at": "2026-12-13T16:56:15.602080+00:00",
         "market_date": "2026-12-11",
         "tickers": {
           "BAC": {
@@ -98146,7 +98146,7 @@
       "inference": "approximate pointwise intervals, not simultaneous or sequential guarantees",
       "theorem_source_status": "standard KL form; original classroom Theorem 1.1 not yet verified"
     },
-    "market_snapshot_sha256": "1fd3ad5c48717e966bf969fb807b8eed1e19d50b14e24d630235caf2c792a126",
+    "market_snapshot_sha256": "408b9f60718a19a6bbae9665b178705cbe2e7b88c4155382d50caf687987061e",
     "as_of": "2026-12-11",
     "samples": {
       "daily": {
@@ -101033,7 +101033,7 @@
     "schema_version": 1,
     "kind": "lecture_research_extension",
     "as_of": "2026-12-11",
-    "source_sha256": "1fd3ad5c48717e966bf969fb807b8eed1e19d50b14e24d630235caf2c792a126",
+    "source_sha256": "408b9f60718a19a6bbae9665b178705cbe2e7b88c4155382d50caf687987061e",
     "fixed_research_sha256": "82b3624f480344956ac2cf69606d8259dc227786a4b53c6f3895088adfc5fcfd",
     "monitoring": {
       "kind": "conditional_thesis_monitoring_not_trade_performance",
@@ -102259,7 +102259,7 @@
         "status": "complete",
         "reason": null,
         "retained_signal_dates": 13,
-        "state_sha256": "f8f41f39d2503bb1628b81fa8ea885196b784ee91eb42b6e59fd818668429d8f",
+        "state_sha256": "910c0636b74a6804b6964b60c97cbc820436bacd339e637758d66f3cddeb0f47",
         "policy": "Append-only private evidence; complete source coverage may reconstruct it. No rolling reset or automatic historical rebase."
       }
     },
@@ -117779,7 +117779,7 @@
       "premium_budget": "Let q be the selected-week share, B_U and B_F be all/selected conditional break-even rates after cost. Equal expected weekly net cashflow requires q*p_F - p_U = q*B_F - B_U. The allowable weekly forgone premium is B_U - q*B_F. At equal constant premium p in both groups, filtering helps only if p < (B_U - q*B_F)/(1-q), ignoring cash yield. No actual premium or alpha is inferred."
     }
   },
-  "generated_at": "2026-12-12T17:39:13.025176+00:00",
+  "generated_at": "2026-12-13T16:57:58.416547+00:00",
   "projection": {
     "version": 1,
     "kind": "aggregate_course_research",
@@ -117792,9 +117792,9 @@
     "source_proof": {
       "source": "LSEG Data Platform",
       "strategy_revision": "gap-aware-flexible-weekly-v2",
-      "market_snapshot_sha256": "1fd3ad5c48717e966bf969fb807b8eed1e19d50b14e24d630235caf2c792a126",
-      "market_retrieved_at": "2026-12-12T17:37:53.786936+00:00",
-      "historical_generated_at": "2026-12-12T17:38:31.617188+00:00",
+      "market_snapshot_sha256": "408b9f60718a19a6bbae9665b178705cbe2e7b88c4155382d50caf687987061e",
+      "market_retrieved_at": "2026-12-13T16:56:15.602080+00:00",
+      "historical_generated_at": "2026-12-13T16:57:05.478724+00:00",
       "window": {
         "analysis_start": "2023-12-11",
         "analysis_end": "2026-12-11",
@@ -117803,9 +117803,9 @@
         "expected_sample_sessions": 754
       }
     },
-    "historical_signals_sha256": "357857a96fca59b0c23cf89b454e9b1de93d2f2ae8e22fa527dcdd78a1cd99a4",
+    "historical_signals_sha256": "0a106a865178f02d2ff920753e9b9cc6709ef7d55e5a739554874020c8ff280d",
     "permission": "Owner-authorized course research summaries only. Separate LSEG confirmation of this display scope remains pending; this is not a blanket redistribution license.",
     "raw_price_paths_included": false,
-    "summary_sha256": "32d97fdb53784dc31f302d47b9940ec077f104b21c41ddd36d513b2f07110901"
+    "summary_sha256": "72a5881c23583749c469191adbf05496557b97576c26c07bb1ca3b0e6486320a"
   }
 }
