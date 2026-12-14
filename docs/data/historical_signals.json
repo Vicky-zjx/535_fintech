@@ -134351,7 +134351,7 @@
   },
   "entry_sampling": "Every eligible next XNYS session; legacy weekly keys now contain daily entry opportunities, not orders or independent weekly trades. The live planner applies the durable once-per-ticker/week cap.",
   "scope": "Technical eligibility only; no historical option selection, cash allocation, fills, NAV or returns. Current fixed universe; closes as retrieved, not vintage unrevised data. SMA uses latest valid observations within 55 sessions; HV uses only adjacent-session returns.",
-  "generated_at": "2026-12-13T16:57:05.478724+00:00",
+  "generated_at": "2026-12-14T18:19:27.238935+00:00",
   "market_snapshot_sha256": "408b9f60718a19a6bbae9665b178705cbe2e7b88c4155382d50caf687987061e",
-  "matches_latest_market_attempt": true
+  "matches_latest_market_attempt": false
 }
