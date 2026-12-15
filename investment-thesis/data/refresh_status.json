@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "attempted_at": "2026-12-14T18:20:11.224321+00:00",
+  "attempted_at": "2026-12-15T22:31:35.124409+00:00",
   "context": "GitHub Actions",
-  "upstream_conclusion": "failure",
-  "status": "failed",
-  "reason": "Upstream nightly workflow did not succeed; previous validated evidence retained.",
-  "evidence_generated_at": "2026-12-13T16:57:58.416547+00:00",
-  "market_snapshot_sha256": "408b9f60718a19a6bbae9665b178705cbe2e7b88c4155382d50caf687987061e",
+  "upstream_conclusion": "success",
+  "status": "success",
+  "reason": null,
+  "evidence_generated_at": "2026-12-15T22:31:35.124409+00:00",
+  "market_snapshot_sha256": "764ad963fdcafe4c19894845da80fd6b0cfcde8c57cae6df9659a33d8ae1bcf2",
   "forward_storage_warning": null
 }
