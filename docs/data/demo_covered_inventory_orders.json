@@ -1,19 +1,31 @@
 [
   {
-    "id": "fin535-demo-pfe-call-2026-12-16",
-    "for": "2026-12-16",
+    "id": "fin535-demo-bac-call-2026-12-17",
+    "for": "2026-12-17",
+    "order_type": "mkt",
+    "action": "SHT",
+    "qty": 1,
+    "underlying": 10098,
+    "contract": "call",
+    "expiry": "2026-12-24",
+    "strike": 46.0,
+    "ref": "prev_close"
+  },
+  {
+    "id": "fin535-demo-pfe-call-2026-12-17",
+    "for": "2026-12-17",
     "order_type": "mkt",
     "action": "SHT",
     "qty": 1,
     "underlying": 11031,
     "contract": "call",
     "expiry": "2026-12-24",
-    "strike": 27.5,
+    "strike": 26.5,
     "ref": "prev_close"
   },
   {
-    "id": "fin535-demo-f-call-2026-12-16",
-    "for": "2026-12-16",
+    "id": "fin535-demo-f-call-2026-12-17",
+    "for": "2026-12-17",
     "order_type": "mkt",
     "action": "SHT",
     "qty": 1,
