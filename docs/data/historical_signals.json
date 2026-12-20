@@ -3,7 +3,7 @@
   "kind": "historical_technical_signal_analysis",
   "strategy_revision": "gap-aware-flexible-weekly-v2",
   "source": "LSEG Data Platform",
-  "market_retrieved_at": "2026-12-19T08:51:43.848353+00:00",
+  "market_retrieved_at": "2026-12-20T08:56:59.730518+00:00",
   "window": {
     "analysis_start": "2023-12-18",
     "analysis_end": "2026-12-18",
@@ -134337,7 +134337,7 @@
   },
   "entry_sampling": "Every eligible next XNYS session; legacy weekly keys now contain daily entry opportunities, not orders or independent weekly trades. The live planner applies the durable once-per-ticker/week cap.",
   "scope": "Technical eligibility only; no historical option selection, cash allocation, fills, NAV or returns. Current fixed universe; closes as retrieved, not vintage unrevised data. SMA uses latest valid observations within 55 sessions; HV uses only adjacent-session returns.",
-  "generated_at": "2026-12-19T08:52:15.240945+00:00",
-  "market_snapshot_sha256": "1b3f8bd465f2bc2ed9788a57a80d3bbf15aae3b1c2578ad23ce1ecc35c4fd55d",
+  "generated_at": "2026-12-20T08:57:19.937828+00:00",
+  "market_snapshot_sha256": "21cb58fa992a4c05ea0b0a3f201be931c088c1af9a314c2d598bddb16e7391c3",
   "matches_latest_market_attempt": true
 }
