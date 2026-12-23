@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "scope": "proposal_lifecycle_not_execution_history",
-  "as_of": "2026-12-21",
-  "target_session": "2026-12-22",
-  "evaluation_attempted_at": "2026-12-22T09:46:04.566405+00:00",
-  "market_retrieved_at": "2026-12-22T09:46:04.566405+00:00",
+  "as_of": "2026-12-22",
+  "target_session": "2026-12-23",
+  "evaluation_attempted_at": "2026-12-23T09:27:45.501246+00:00",
+  "market_retrieved_at": "2026-12-23T09:27:45.501246+00:00",
   "history_sha256": "7806db59c385799836edae828c3ffce430d84588db0b83e1f4223391c888d6c5",
   "orders_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-  "status_sha256": "a40aa569ec302ff384a9753f4f7e950c24223c799f809c0a3357e3bdf8cb0b1b",
+  "status_sha256": "50c780716c298a8e72ce67cba735702b396b4ce105e484f65bd3e6417624e59e",
   "records": [
     {
       "order": {
@@ -65,14 +65,14 @@
     "weekly_cap_preserved": true,
     "status": "success",
     "calendar": {
-      "as_of": "2026-12-21",
-      "target_session": "2026-12-22",
+      "as_of": "2026-12-22",
+      "target_session": "2026-12-23",
       "first_session_of_week": false,
       "exchange": "XNYS",
-      "close_time": "2026-12-21T21:00:00+00:00"
+      "close_time": "2026-12-22T21:00:00+00:00"
     },
-    "market_retrieved_at": "2026-12-22T09:46:04.566405+00:00",
-    "market_snapshot_sha256": "946c9b4237b1b43f8776fb7e5427c9b740a55e0c7f22f51108acf2d15284f0b9",
+    "market_retrieved_at": "2026-12-23T09:27:45.501246+00:00",
+    "market_snapshot_sha256": "624719688462bea5f7fee2884e1493beaa42e07e8af5982158f6388a7f509f72",
     "capital": {
       "passed": true,
       "reasons": [],
@@ -118,8 +118,7 @@
         "technical_status": "Technical filter failed",
         "category": "Technical filter failed",
         "reasons": [
-          "trend filter failed",
-          "volatility filter failed"
+          "trend filter failed"
         ]
       }
     ],
