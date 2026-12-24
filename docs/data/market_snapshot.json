@@ -1,18 +1,18 @@
 {
   "mode": "live",
   "source": "LSEG Data Platform",
-  "retrieved_at": "2026-12-23T09:27:45.501246+00:00",
+  "retrieved_at": "2026-12-24T09:44:00.492940+00:00",
   "calendar": {
-    "as_of": "2026-12-22",
-    "target_session": "2026-12-23",
+    "as_of": "2026-12-23",
+    "target_session": "2026-12-24",
     "first_session_of_week": false,
     "exchange": "XNYS",
-    "close_time": "2026-12-22T21:00:00+00:00"
+    "close_time": "2026-12-23T21:00:00+00:00"
   },
   "history_window": {
-    "analysis_start": "2023-12-22",
-    "analysis_end": "2026-12-22",
-    "query_start": "2023-10-05",
+    "analysis_start": "2023-12-23",
+    "analysis_end": "2026-12-23",
+    "query_start": "2023-10-06",
     "warmup_sessions_requested": 55,
     "expected_sample_sessions": 752
   },
@@ -21,10 +21,6 @@
       "ric": "BAC.N",
       "identity_verified": true,
       "history": [
-        {
-          "date": "2023-10-05",
-          "close": 26.06
-        },
         {
           "date": "2023-10-06",
           "close": 26.07
@@ -3248,6 +3244,10 @@
         {
           "date": "2026-12-22",
           "close": 46.53
+        },
+        {
+          "date": "2026-12-23",
+          "close": 46.89
         }
       ],
       "contracts": [
@@ -3258,7 +3258,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3270,7 +3270,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3282,7 +3282,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3294,7 +3294,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3306,7 +3306,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3318,7 +3318,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3330,7 +3330,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3342,7 +3342,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3354,7 +3354,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3366,7 +3366,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3378,7 +3378,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3390,7 +3390,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3402,7 +3402,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3414,7 +3414,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3426,7 +3426,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3438,7 +3438,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3450,7 +3450,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3462,7 +3462,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3474,7 +3474,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3486,7 +3486,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3498,7 +3498,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3510,7 +3510,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3522,7 +3522,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3534,7 +3534,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3546,7 +3546,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3558,7 +3558,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3570,7 +3570,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3582,7 +3582,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3594,7 +3594,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3606,7 +3606,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3618,7 +3618,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3630,7 +3630,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3642,7 +3642,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3654,7 +3654,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3666,7 +3666,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3678,7 +3678,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3690,7 +3690,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3702,7 +3702,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3714,7 +3714,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3726,7 +3726,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3738,7 +3738,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3750,7 +3750,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3762,7 +3762,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3774,7 +3774,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3786,7 +3786,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3798,7 +3798,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3810,7 +3810,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3822,7 +3822,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3834,7 +3834,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3846,7 +3846,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3858,7 +3858,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3870,7 +3870,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3882,7 +3882,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3894,7 +3894,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3906,7 +3906,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3918,7 +3918,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3930,7 +3930,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3942,7 +3942,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3954,7 +3954,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3966,7 +3966,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3978,7 +3978,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -3990,7 +3990,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -4002,7 +4002,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -4014,7 +4014,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -4026,7 +4026,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -4038,7 +4038,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -4050,7 +4050,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -4062,7 +4062,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -4074,7 +4074,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -4086,7 +4086,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -4098,7 +4098,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -4110,7 +4110,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -4122,7 +4122,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -4134,7 +4134,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -4146,7 +4146,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -4158,7 +4158,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -4170,7 +4170,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -4182,7 +4182,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -4194,7 +4194,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -4206,7 +4206,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -4218,7 +4218,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -4230,7 +4230,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -4242,7 +4242,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -4254,7 +4254,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -4262,8 +4262,8 @@
       ],
       "errors": [],
       "price_recovery": {
-        "window_start": "2026-10-06",
-        "window_end": "2026-12-22",
+        "window_start": "2026-10-07",
+        "window_end": "2026-12-23",
         "field": "TR.PriceClose",
         "currency": "USD",
         "recovered": [],
@@ -4283,10 +4283,6 @@
       "ric": "KO.N",
       "identity_verified": true,
       "history": [
-        {
-          "date": "2023-10-05",
-          "close": 52.38
-        },
         {
           "date": "2023-10-06",
           "close": 53.14
@@ -7510,6 +7506,10 @@
         {
           "date": "2026-12-22",
           "close": 93.28
+        },
+        {
+          "date": "2026-12-23",
+          "close": 93.59
         }
       ],
       "contracts": [
@@ -7520,7 +7520,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7532,7 +7532,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7544,7 +7544,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7556,7 +7556,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7568,7 +7568,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7580,7 +7580,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7592,7 +7592,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7604,7 +7604,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7616,7 +7616,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7628,7 +7628,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7640,7 +7640,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7652,7 +7652,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7664,7 +7664,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7676,7 +7676,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7688,7 +7688,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7700,7 +7700,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7712,7 +7712,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7724,7 +7724,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7736,7 +7736,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7748,7 +7748,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7760,7 +7760,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7772,7 +7772,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7784,7 +7784,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7796,7 +7796,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7808,7 +7808,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7820,7 +7820,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7832,7 +7832,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7844,7 +7844,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7856,7 +7856,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7868,7 +7868,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7880,7 +7880,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7892,7 +7892,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7904,7 +7904,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7916,7 +7916,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7928,7 +7928,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7940,7 +7940,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7952,7 +7952,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7964,7 +7964,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7976,7 +7976,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -7988,7 +7988,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8000,7 +8000,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8012,7 +8012,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8024,7 +8024,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8036,7 +8036,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8048,7 +8048,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8060,7 +8060,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8072,7 +8072,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8084,7 +8084,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8096,7 +8096,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8108,7 +8108,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8120,7 +8120,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8132,7 +8132,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8144,7 +8144,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8156,7 +8156,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8168,7 +8168,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8180,7 +8180,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8192,7 +8192,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8204,7 +8204,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8216,7 +8216,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8228,7 +8228,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8240,7 +8240,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8252,7 +8252,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8264,7 +8264,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8276,7 +8276,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8288,7 +8288,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8300,7 +8300,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8312,7 +8312,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8324,7 +8324,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8336,7 +8336,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8348,7 +8348,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8360,7 +8360,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8372,7 +8372,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8384,7 +8384,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8396,7 +8396,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -8404,8 +8404,8 @@
       ],
       "errors": [],
       "price_recovery": {
-        "window_start": "2026-10-06",
-        "window_end": "2026-12-22",
+        "window_start": "2026-10-07",
+        "window_end": "2026-12-23",
         "field": "TR.PriceClose",
         "currency": "USD",
         "recovered": [],
@@ -8425,10 +8425,6 @@
       "ric": "PFE.N",
       "identity_verified": true,
       "history": [
-        {
-          "date": "2023-10-05",
-          "close": 33.47
-        },
         {
           "date": "2023-10-06",
           "close": 33.13
@@ -11652,6 +11648,10 @@
         {
           "date": "2026-12-22",
           "close": 26.27
+        },
+        {
+          "date": "2026-12-23",
+          "close": 26.45
         }
       ],
       "contracts": [
@@ -11662,7 +11662,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -11674,7 +11674,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -11686,7 +11686,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -11698,7 +11698,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -11710,7 +11710,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -11722,7 +11722,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -11734,7 +11734,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -11746,7 +11746,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -11758,7 +11758,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -11770,7 +11770,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -11782,7 +11782,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -11794,7 +11794,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -11806,7 +11806,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -11818,7 +11818,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -11830,7 +11830,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -11842,7 +11842,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -11854,7 +11854,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -11866,7 +11866,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -11878,7 +11878,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -11890,7 +11890,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -11902,7 +11902,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -11914,7 +11914,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -11926,7 +11926,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -11938,7 +11938,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -11950,7 +11950,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -11962,7 +11962,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -11974,7 +11974,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -11986,7 +11986,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -11998,7 +11998,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12010,7 +12010,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12022,7 +12022,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12034,7 +12034,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12046,7 +12046,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12058,7 +12058,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12070,7 +12070,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12082,7 +12082,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12094,7 +12094,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12106,7 +12106,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12118,7 +12118,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12130,7 +12130,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12142,7 +12142,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12154,7 +12154,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12166,7 +12166,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12178,7 +12178,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12190,7 +12190,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12202,7 +12202,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12214,7 +12214,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12226,7 +12226,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12238,7 +12238,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12250,7 +12250,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12262,7 +12262,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12274,7 +12274,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12286,7 +12286,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12298,7 +12298,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12310,7 +12310,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12322,7 +12322,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12334,7 +12334,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12346,7 +12346,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12358,7 +12358,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12370,7 +12370,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12382,7 +12382,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12394,7 +12394,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12406,7 +12406,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12418,7 +12418,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12430,7 +12430,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12442,7 +12442,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12454,7 +12454,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12466,7 +12466,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12478,7 +12478,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12490,7 +12490,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12502,7 +12502,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12514,7 +12514,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12526,7 +12526,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12538,7 +12538,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -12546,8 +12546,8 @@
       ],
       "errors": [],
       "price_recovery": {
-        "window_start": "2026-10-06",
-        "window_end": "2026-12-22",
+        "window_start": "2026-10-07",
+        "window_end": "2026-12-23",
         "field": "TR.PriceClose",
         "currency": "USD",
         "recovered": [],
@@ -12567,10 +12567,6 @@
       "ric": "F.N",
       "identity_verified": true,
       "history": [
-        {
-          "date": "2023-10-05",
-          "close": 11.9
-        },
         {
           "date": "2023-10-06",
           "close": 12.0
@@ -15794,6 +15790,10 @@
         {
           "date": "2026-12-22",
           "close": 12.52
+        },
+        {
+          "date": "2026-12-23",
+          "close": 12.59
         }
       ],
       "contracts": [
@@ -15804,7 +15804,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -15816,7 +15816,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -15828,7 +15828,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -15840,7 +15840,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -15852,7 +15852,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -15864,7 +15864,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -15876,7 +15876,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -15888,7 +15888,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -15900,7 +15900,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -15912,7 +15912,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -15924,7 +15924,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -15936,7 +15936,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -15948,7 +15948,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -15960,7 +15960,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -15972,7 +15972,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -15984,7 +15984,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -15996,7 +15996,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16008,7 +16008,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16020,7 +16020,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16032,7 +16032,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16044,7 +16044,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16056,7 +16056,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16068,7 +16068,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16080,7 +16080,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16092,7 +16092,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16104,7 +16104,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16116,7 +16116,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16128,7 +16128,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16140,7 +16140,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16152,7 +16152,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16164,7 +16164,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16176,7 +16176,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16188,7 +16188,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16200,7 +16200,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16212,7 +16212,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16224,7 +16224,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16236,7 +16236,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16248,7 +16248,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16260,7 +16260,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16272,7 +16272,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16284,7 +16284,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16296,7 +16296,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16308,7 +16308,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16320,7 +16320,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16332,7 +16332,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16344,7 +16344,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16356,7 +16356,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16368,7 +16368,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16380,7 +16380,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16392,7 +16392,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16404,7 +16404,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16416,7 +16416,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16428,7 +16428,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16440,7 +16440,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16452,7 +16452,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16464,7 +16464,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16476,7 +16476,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16488,7 +16488,7 @@
           "expiry": "2026-12-31",
           "multiplier": 100,
           "terms_verified": true,
-          "observed_on": "2026-12-22",
+          "observed_on": "2026-12-23",
           "delta": null,
           "delta_date": null,
           "terms_source": "LSEG discovery: LotSize=100, Standard, USD, American; ordinary OPRA root"
@@ -16496,8 +16496,8 @@
       ],
       "errors": [],
       "price_recovery": {
-        "window_start": "2026-10-06",
-        "window_end": "2026-12-22",
+        "window_start": "2026-10-07",
+        "window_end": "2026-12-23",
         "field": "TR.PriceClose",
         "currency": "USD",
         "recovered": [],
@@ -17347,11 +17347,6 @@
           806
         ],
         "data": [
-          [
-            "BAC.N",
-            "2023-10-05T00:00:00.000",
-            26.06
-          ],
           [
             "BAC.N",
             "2023-10-06T00:00:00.000",
@@ -21381,6 +21376,11 @@
             "BAC.N",
             "2026-12-22T00:00:00.000",
             46.53
+          ],
+          [
+            "BAC.N",
+            "2026-12-23T00:00:00.000",
+            46.89
           ]
         ]
       },
@@ -23426,11 +23426,6 @@
           806
         ],
         "data": [
-          [
-            "KO.N",
-            "2023-10-05T00:00:00.000",
-            52.38
-          ],
           [
             "KO.N",
             "2023-10-06T00:00:00.000",
@@ -27460,6 +27455,11 @@
             "KO.N",
             "2026-12-22T00:00:00.000",
             93.28
+          ],
+          [
+            "KO.N",
+            "2026-12-23T00:00:00.000",
+            93.59
           ]
         ]
       },
@@ -29365,11 +29365,6 @@
           806
         ],
         "data": [
-          [
-            "PFE.N",
-            "2023-10-05T00:00:00.000",
-            33.47
-          ],
           [
             "PFE.N",
             "2023-10-06T00:00:00.000",
@@ -33399,6 +33394,11 @@
             "PFE.N",
             "2026-12-22T00:00:00.000",
             26.27
+          ],
+          [
+            "PFE.N",
+            "2026-12-23T00:00:00.000",
+            26.45
           ]
         ]
       },
@@ -35304,11 +35304,6 @@
           806
         ],
         "data": [
-          [
-            "F.N",
-            "2023-10-05T00:00:00.000",
-            11.9
-          ],
           [
             "F.N",
             "2023-10-06T00:00:00.000",
@@ -39338,6 +39333,11 @@
             "F.N",
             "2026-12-22T00:00:00.000",
             12.52
+          ],
+          [
+            "F.N",
+            "2026-12-23T00:00:00.000",
+            12.59
           ]
         ]
       },
