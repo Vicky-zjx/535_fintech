@@ -3,11 +3,11 @@
   "scope": "proposal_lifecycle_not_execution_history",
   "as_of": "2026-12-24",
   "target_session": "2026-12-28",
-  "evaluation_attempted_at": "2026-12-25T09:46:09.553130+00:00",
-  "market_retrieved_at": "2026-12-25T09:46:09.553130+00:00",
+  "evaluation_attempted_at": "2026-12-26T09:19:14.715069+00:00",
+  "market_retrieved_at": "2026-12-26T09:19:14.715069+00:00",
   "history_sha256": "7806db59c385799836edae828c3ffce430d84588db0b83e1f4223391c888d6c5",
   "orders_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-  "status_sha256": "9fa6868d20a43995952096fbedb8aebe99956b040c27589363d23825c2ec0cde",
+  "status_sha256": "533d9def29597d00331ebb82821f590696e6bd720f1962db17f813b509ef3268",
   "records": [
     {
       "order": {
@@ -71,8 +71,8 @@
       "exchange": "XNYS",
       "close_time": "2026-12-24T18:00:00+00:00"
     },
-    "market_retrieved_at": "2026-12-25T09:46:09.553130+00:00",
-    "market_snapshot_sha256": "d2e00f30b70885e5fd10becdbba56d22024ff5d8a96b517536bf32d74ec1212b",
+    "market_retrieved_at": "2026-12-26T09:19:14.715069+00:00",
+    "market_snapshot_sha256": "dd1292385ad7bd357e6f58563a9c2afbe2fd611b0d941b7b217398125f57dae3",
     "capital": {
       "passed": true,
       "reasons": [],
